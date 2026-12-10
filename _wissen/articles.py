@@ -1,6 +1,59 @@
 # Artikel für /wissen/. Eigene Texte von Bestands-Manager.com (Grundlage: Praxisbuch „Geld im Regal“).
 ARTICLES = [
 {
+'slug': 'ladenhueter-vor-der-inventur-abbauen',
+'title': 'Ladenhüter vor der Inventur abbauen: so geht es',
+'h1': 'Ladenhüter vor der Inventur abbauen',
+'desc': 'Was vor dem Stichtag noch raus kann, müssen Sie nicht zählen und nicht bewerten. Drei Wochen, drei Schritte: Liste ziehen, entscheiden, kennzeichnen.',
+'date': '2026-12-10', 'date_de': '10. Dezember 2026',
+'about': ['Ladenhüter', 'Inventur', 'Kapitalbindung'],
+'img': 'team-diskutiert-im-lager', 'img_alt': 'Ein Team bespricht sich im Lager an einem Tisch mit Laptop und Fittingen',
+'kurz': 'Ziehen Sie drei Wochen vor der Inventur eine Liste aller Artikel, die seit mindestens 180 Tagen nicht verkauft wurden, und sortieren Sie sie nach Bestandswert. Für die teuersten 20 entscheiden Sie sofort: zurück an den Lieferanten, Angebot an Stammkunden, Restpostenhändler oder umlagern. Was bis zum Stichtag nicht weggeht, stellen Sie zusammen und kennzeichnen es. Dann geht das Zählen schneller, und die Liste für die Bewertung mit dem Steuerberater ist schon fertig.',
+'kurz_list': 'Drei Wochen vor dem Stichtag: Liste ziehen, die teuersten 20 entscheiden, den Rest kennzeichnen.',
+'body': '''<h2>Warum gerade jetzt?</h2>
+<p>Viele Händler zählen zum 31. Dezember. Bei der <a href="../glossar.html#inventur">Inventur</a> wird jeder Artikel gezählt und bewertet, auch der Karton, der seit zwei Jahren im obersten Regal steht. Drei Gründe, die Ladenhüter vorher anzugehen:</p>
+<ul>
+<li><strong>Weniger zählen.</strong> Was vor dem Stichtag das Haus verlässt, taucht in der Zählliste nicht mehr auf.</li>
+<li><strong>Klare Bewertung.</strong> Ware, die nur noch mit Abschlag verkäuflich ist, darf in der Bilanz nicht mehr zum Einkaufspreis stehen (<a href="../glossar.html#niederstwertprinzip">Niederstwertprinzip</a>). Wer seine Ladenhüter vorher kennt, kann die <a href="../glossar.html#abwertung">Abwertung</a> in Ruhe mit dem Steuerberater besprechen.</li>
+<li><strong>Geld und Platz fürs neue Jahr.</strong> Im Januar und Februar stehen bei vielen Fachhändlern Messen und <a href="../glossar.html#vororder">Vororder</a> an. Wer dann weiß, was noch vom letzten Mal liegt, bestellt weniger doppelt.</li>
+</ul>
+<h2>Schritt 1: Die Liste ziehen (erste Woche)</h2>
+<p>Sie brauchen einen Export aus Ihrer Warenwirtschaft mit Artikelnummer, Bezeichnung, Bestand, Einkaufspreis und dem <strong>Datum des letzten Verkaufs</strong>. Daraus rechnen Sie zwei Spalten: Tage seit dem letzten Verkauf und Bestandswert (Bestand mal Einkaufspreis).</p>
+<ol>
+<li>Markieren Sie alle Artikel mit <strong>mindestens 180 Tagen ohne Verkauf</strong>. Bei Ersatzteilen und sehr langsam drehendem Sortiment nehmen Sie 365 Tage.</li>
+<li>Nehmen Sie drei Gruppen wieder heraus: <strong>Saisonware</strong>, die gerade in der Saison ist oder erst wieder kommt (Streusalz im Dezember ist kein Ladenhüter, Gartenware auch nicht). <strong>Neue Artikel</strong>, die noch keine 180 Tage im Sortiment sind. Und <strong>bewusst gehaltene Artikel</strong>, etwa das Ersatzteil für Ihren wichtigsten Kunden.</li>
+<li>Sortieren Sie den Rest nach Bestandswert, die teuersten nach oben.</li>
+</ol>
+<p>Meist steckt der größte Teil des Geldes in wenigen Artikeln. Die ersten 20 Zeilen sind Ihre Arbeitsliste für die nächsten zwei Wochen.</p>
+<h2>Schritt 2: Die teuersten 20 entscheiden (zweite Woche)</h2>
+<p>Für jeden dieser Artikel fällt eine Entscheidung, mit Name und Datum. Die Wege, die vor dem Jahresende noch funktionieren:</p>
+<ul>
+<li><strong>Lieferant anrufen.</strong> Fragen Sie nach einer <a href="../glossar.html#lieferantenretoure">Rücknahme</a> gegen Gutschrift oder im Tausch gegen Ware, die Sie brauchen. Oft gibt es eine Gebühr oder eine Frist, deshalb jetzt fragen und nicht erst im Januar.</li>
+<li><strong>Angebot an Stammkunden.</strong> Ein kurzes Restposten-Angebot per Mail oder an der Theke, gültig bis 30. Dezember.</li>
+<li><strong>Restpostenhändler oder Online-Marktplatz.</strong> Weniger Erlös, dafür schnell erledigt.</li>
+<li><strong>Umlagern</strong> an einen anderen Standort, an dem der Artikel noch läuft.</li>
+<li><strong>Spenden</strong>, nach Rücksprache mit dem Steuerberater wegen der Umsatzsteuer.</li>
+</ul>
+<p>Beispiel: Ein Fachhändler findet 30 Artikel ohne Verkauf seit über 180 Tagen, Einkaufswert zusammen 9.000 €. Ein Restpostenhändler zahlt heute 3.000 €. Bleibt die Ware liegen, kosten diese 3.000 € bei einem Lagerkostensatz von 20 Prozent rund 600 € im Jahr, und der Restwert sinkt weiter. Verkauft er vor dem 31. Dezember, hat er 3.000 € auf dem Konto, 30 Positionen weniger zu zählen und ein freies Regal. Die 9.000 € Einkaufswert kommen in der Rechnung nicht vor, sie sind ohnehin ausgegeben. Wie Sie Behalten und Verkaufen genau vergleichen, steht im Leitfaden <a href="ladenhueter-abbauen.html">Ladenhüter erkennen und abbauen</a>.</p>
+<h2>Schritt 3: Was bleibt, kennzeichnen (dritte Woche)</h2>
+<p>Nicht alles geht bis zum Stichtag weg. Das ist kein Problem, wenn Sie es ordnen:</p>
+<ul>
+<li><strong>Zusammenstellen.</strong> Räumen Sie die übrigen Ladenhüter auf einen eigenen Lagerplatz oder markieren Sie sie deutlich. Das spart beim Zählen Zeit.</li>
+<li><strong>Liste für die Bewertung.</strong> Notieren Sie je Artikel, was er heute realistisch noch bringt. Diese Liste geben Sie Ihrem Steuerberater.</li>
+<li><strong>Unverkäufliches belegen.</strong> Was kaputt oder veraltet ist und entsorgt wird, dokumentieren Sie mit Datum und Beleg.</li>
+<li><strong>Bestellsperre setzen.</strong> Kennzeichnen Sie alle Ladenhüter in der Warenwirtschaft als Auslaufartikel, damit niemand nachbestellt.</li>
+</ul>
+<h2>Nach der Inventur: die Zählliste weiter nutzen</h2>
+<p>Die frisch gezählte Liste ist der genaueste Stand des Jahres. Setzen Sie neben jede Zeile das Datum des letzten Verkaufs, dann sehen Sie im Januar sofort, was weiter abgebaut werden muss. Nehmen Sie die Liste mit zur Messe und zur Vororder: Was vom letzten Jahr noch im Regal steht, bestellen Sie nicht in der alten Menge nach.</p>''',
+'faq': [
+ ('Lohnt es sich kurz vor der Inventur noch, Ladenhüter abzubauen?', 'Ja. Auch in wenigen Tagen lassen sich die teuersten 10 bis 20 Artikel angehen: Lieferanten anrufen, ein Restposten-Angebot machen. Was nicht mehr weggeht, kennzeichnen Sie, damit Zählung und Bewertung schneller gehen.'),
+ ('Muss ich Ladenhüter bei der Inventur abwerten?', 'Ware, die am Stichtag weniger wert ist als ihr Einkaufspreis, wird in der Bilanz mit dem niedrigeren Wert angesetzt (Niederstwertprinzip). Wie hoch der Abschlag ist, klären Sie mit Ihrem Steuerberater. Eine Liste der Ladenhüter mit dem Erlös, den sie heute noch bringen, ist dafür eine gute Grundlage.'),
+ ('Ab wann gilt ein Artikel als Ladenhüter?', 'Im Handel hat sich die Grenze von 180 Tagen ohne Verkauf bewährt. Bei Ersatzteilen und sehr langsam drehendem Sortiment sind 365 Tage oft passender. Saisonware, neue Artikel und bewusst gehaltene Artikel nehmen Sie vorher heraus.'),
+ ('Was mache ich mit Ladenhütern, die nach der Inventur noch da sind?', 'Bestellsperre setzen und in den ersten Wochen des neuen Jahres weiter abbauen, bevor Messe und Vororder anstehen. Jeder Monat, den die Ware länger liegt, kostet Lagerkosten, und ihr Restwert sinkt.'),
+],
+'cta_h': 'Welche Artikel müssen vor der Inventur raus?', 'cta_p': 'Der Geld-im-Regal-Check (Excel, 49 €) gibt jedem Artikel einen Status – Ladenhüter, Überbestand, einschlafend, Fehlmengen-Risiko – und zeigt das freisetzbare Kapital in Euro.', 'cta_href': '../geld-im-regal-check.html', 'cta_btn': 'Geld-im-Regal-Check ansehen',
+},
+{
 'slug': 'ladenhueter-abbauen',
 'title': 'Ladenhüter erkennen und abbauen: Leitfaden für Händler',
 'h1': 'Ladenhüter erkennen und abbauen',
