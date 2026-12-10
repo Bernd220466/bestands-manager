@@ -39,6 +39,10 @@
 .g-formula span{display:block;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--orange-ink)}
 .g-rel{font-size:.92rem;color:var(--muted)}
 .g-empty{display:none;color:var(--muted);margin-top:24px}
+.gp{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:10px;padding:22px 24px;margin-top:48px;display:grid;gap:18px}
+.gp h2{font-size:1.9rem;margin:4px 0 8px}.gp ul{padding-left:1.2em;margin:8px 0 0}.gp li{margin:4px 0}
+.gp .gratis-form iframe{width:100%}
+.gp-hint{background:var(--surface);border:1px dashed var(--orange);border-radius:8px;padding:12px 16px;margin:16px 0}.gp-hint a{font-weight:700}
 .g-cta{margin-top:48px;background:var(--navy);color:var(--on-navy);border-radius:12px;padding:28px}
 .g-cta h2{color:var(--on-navy);font-size:1.9rem;margin-bottom:8px}
 .g-cta p{color:var(--on-navy-muted);margin:0 0 16px}
@@ -63,6 +67,7 @@
 <p class="eyebrow">Glossar</p>
 <h1>Bestandsmanagement von A bis Z</h1>
 <p class="g-lead">Die wichtigsten Begriffe rund um Lager, Bestand und Disposition – kurz und verständlich erklärt, mit Formeln zum Nachrechnen. Das Glossar wächst laufend.</p>
+<p class="gp-hint"><b>Gratis:</b> Der Ladenhüter-Schnellcheck (Excel) zeigt in 15 Minuten, wie viel Geld in Ihren Ladenhütern steckt. <a href="#gratis">Zum Gratis-Paket</a></p>
 <div class="g-tools">
   <input class="g-search" id="q" type="search" placeholder="Begriff suchen, z. B. Reichweite" aria-label="Glossar durchsuchen">
   <div class="g-chips" role="group" aria-label="Nach Thema filtern">
@@ -480,6 +485,17 @@
 <p class="g-rel">Siehe auch: <a href="#reichweite">Reichweite</a> · <a href="#ueberbestand">Überbestand</a></p></article>
 </div>
 <p class="g-empty" id="empty">Kein Begriff gefunden. Fehlt Ihnen etwas? Schreiben Sie an info@bestands-manager.com.</p>
+<section class="gp" id="gratis" aria-labelledby="gratis-h">
+<div class="gp-text"><p class="eyebrow">Gratis-Paket</p>
+<h2 id="gratis-h">Wie viel Geld liegt in Ihren Ladenhütern?</h2>
+<p>Der „Ladenhüter-Schnellcheck“ (Excel) zeigt in 15 Minuten, wie viel Kapital in Ware steckt, die sich seit Monaten nicht verkauft – und mit welchen 20 Artikeln Sie anfangen. Mit dem Export, den Ihre Warenwirtschaft schon liefert.</p>
+<ul><li>Kein Makro, keine Software, Ihre Daten bleiben bei Ihnen</li><li>Nur 6 Spalten nötig, inklusive letztes Verkaufsdatum</li><li>Dazu gratis: die Buchvorschau „Geld im Regal“ und die Leseprobe „KI im Einkauf und Lager“</li></ul></div>
+<div class="gratis-form">
+        <iframe width="100%" height="420" src="https://3ac432e4.sibforms.com/v2/serve/MUIFAJrBO3l5MxD3EsmCRwwyY-PMK9cLquuYPTAvnssEUvMoh36KMolV19YL14yEUV4Pa9Guj617FA2U2yUIb597xCFL5dSSp0l1Wh4xAUoXrg6bFVMNtiPauXa8fZT5AXXsozqrR3FnLl3Gkprf_ukLRqtqrTHJl1OIYcNZkttWVdsiaG0pB0vpQjv65y7cf7HYeFkvUCY1zNFXrQ==" frameborder="0" scrolling="auto" allowfullscreen title="Anmeldung Ladenhüter-Schnellcheck" loading="lazy" style="display:block;max-width:100%;border:0"></iframe>
+        <p class="small" style="color:var(--muted);margin-top:8px">Mit „Gratis anfordern“ erhalten Sie die Excel-Datei, die Buchvorschau und die KI-Leseprobe und gelegentlich Praxistipps zur Bestandsoptimierung per E-Mail. Sie bestätigen Ihre Anmeldung per Link (Double-Opt-in) und können sich jederzeit abmelden. Versand über Brevo, Details in der <a href="datenschutz.html#newsletter">Datenschutzerklärung</a>. Vor dem Download bestätigen Sie die <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>.</p>
+        <p class="small" style="color:var(--muted);margin-top:6px"><strong>Keine E-Mail erhalten?</strong> Bitte schauen Sie auch im Spam-Ordner nach.</p>
+      </div>
+</section>
 <section class="g-cta">
   <h2>Wie viel Geld steckt in Ihrem Lager?</h2>
   <p>Wenden Sie die Begriffe direkt auf Ihre Zahlen an – kostenlos und ohne Anmeldung.</p>

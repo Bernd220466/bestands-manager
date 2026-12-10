@@ -24,6 +24,19 @@ for name,cat,defi,form,rel in T:
 <p class="g-rel">Siehe auch: {rels}</p></article>''')
 body.append('</div>')
 cats=sorted({t[1] for t in TERMS})
+# Gratis-Paket-Kasten: Formular und Hinweistext kommen aus der Startseite, damit beide immer gleich sind.
+_root=__import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
+_idx=open(__import__('os').path.join(_root,'index.html'),encoding='utf-8').read()
+_g=_idx[_idx.index('<section id="gratis"'):]; _g=_g[:_g.index('</section>')]
+_form=re.search(r'(<div class="gratis-form">.*?</div>)\s*</div>\s*$',_g,re.S).group(1)
+GRATIS=f'''<section class="gp" id="gratis" aria-labelledby="gratis-h">
+<div class="gp-text"><p class="eyebrow">Gratis-Paket</p>
+<h2 id="gratis-h">Wie viel Geld liegt in Ihren Ladenhütern?</h2>
+<p>Der „Ladenhüter-Schnellcheck“ (Excel) zeigt in 15 Minuten, wie viel Kapital in Ware steckt, die sich seit Monaten nicht verkauft – und mit welchen 20 Artikeln Sie anfangen. Mit dem Export, den Ihre Warenwirtschaft schon liefert.</p>
+<ul><li>Kein Makro, keine Software, Ihre Daten bleiben bei Ihnen</li><li>Nur 6 Spalten nötig, inklusive letztes Verkaufsdatum</li><li>Dazu gratis: die Buchvorschau „Geld im Regal“ und die Leseprobe „KI im Einkauf und Lager“</li></ul></div>
+{_form}
+</section>'''
+
 ld={"@context":"https://schema.org","@type":"DefinedTermSet","name":"Glossar Bestandsmanagement","url":"https://bestands-manager.com/glossar.html",
     "hasDefinedTerm":[{"@type":"DefinedTerm","name":t[0],"description":t[2],"url":"https://bestands-manager.com/glossar.html#"+slug(t[0])} for t in T]}
 page=f'''<!doctype html>
@@ -67,6 +80,10 @@ page=f'''<!doctype html>
 .g-formula span{{display:block;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--orange-ink)}}
 .g-rel{{font-size:.92rem;color:var(--muted)}}
 .g-empty{{display:none;color:var(--muted);margin-top:24px}}
+.gp{{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:10px;padding:22px 24px;margin-top:48px;display:grid;gap:18px}}
+.gp h2{{font-size:1.9rem;margin:4px 0 8px}}.gp ul{{padding-left:1.2em;margin:8px 0 0}}.gp li{{margin:4px 0}}
+.gp .gratis-form iframe{{width:100%}}
+.gp-hint{{background:var(--surface);border:1px dashed var(--orange);border-radius:8px;padding:12px 16px;margin:16px 0}}.gp-hint a{{font-weight:700}}
 .g-cta{{margin-top:48px;background:var(--navy);color:var(--on-navy);border-radius:12px;padding:28px}}
 .g-cta h2{{color:var(--on-navy);font-size:1.9rem;margin-bottom:8px}}
 .g-cta p{{color:var(--on-navy-muted);margin:0 0 16px}}
@@ -91,6 +108,7 @@ page=f'''<!doctype html>
 <p class="eyebrow">Glossar</p>
 <h1>Bestandsmanagement von A bis Z</h1>
 <p class="g-lead">Die wichtigsten Begriffe rund um Lager, Bestand und Disposition – kurz und verständlich erklärt, mit Formeln zum Nachrechnen. Das Glossar wächst laufend.</p>
+<p class="gp-hint"><b>Gratis:</b> Der Ladenhüter-Schnellcheck (Excel) zeigt in 15 Minuten, wie viel Geld in Ihren Ladenhütern steckt. <a href="#gratis">Zum Gratis-Paket</a></p>
 <div class="g-tools">
   <input class="g-search" id="q" type="search" placeholder="Begriff suchen, z. B. Reichweite" aria-label="Glossar durchsuchen">
   <div class="g-chips" role="group" aria-label="Nach Thema filtern">
@@ -101,6 +119,7 @@ page=f'''<!doctype html>
 </div>
 {chr(10).join(body)}
 <p class="g-empty" id="empty">Kein Begriff gefunden. Fehlt Ihnen etwas? Schreiben Sie an info@bestands-manager.com.</p>
+{GRATIS}
 <section class="g-cta">
   <h2>Wie viel Geld steckt in Ihrem Lager?</h2>
   <p>Wenden Sie die Begriffe direkt auf Ihre Zahlen an – kostenlos und ohne Anmeldung.</p>
