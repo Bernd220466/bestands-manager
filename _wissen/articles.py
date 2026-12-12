@@ -308,4 +308,156 @@ ARTICLES += [
 ],
 'cta_h': 'Was kostet Ihr Lager im Jahr?', 'cta_p': 'Der kostenlose Lagerkosten-Rechner braucht vier Zahlen aus Ihrem Jahresabschluss und Ihren Lagerkostensatz. Ohne Anmeldung, Ihre Zahlen bleiben in Ihrem Browser.', 'cta_href': '../rechner.html', 'cta_btn': 'Zum Lagerkosten-Rechner',
 },
+{'slug': 'ladenhueter-verkaufen-ankauf',
+ 'title': 'Wer kauft Ladenhüter an? Sechs Wege und wann sich der Verkauf lohnt · Bestands-Manager.com',
+ 'h1': 'Wer kauft Ladenhüter an? Sechs Wege und wann sich der Verkauf lohnt',
+ 'desc': 'Lieferant, Restpostenbörse, Aufkäufer, Verwerter oder Spende: Wer Ladenhüter ankauft, was jeder Weg bringt, wie Sie besser verhandeln und mit welcher einfachen Rechnung Sie entscheiden, ob '
+         'Verkaufen sich lohnt.',
+ 'date': '2026-12-12',
+ 'date_de': '12. Dezember 2026',
+ 'about': ['Ladenhüter', 'Restposten', 'Lieferantenretoure', 'Kapitalbindung'],
+ 'img': 'haendedruck-mit-lieferant',
+ 'img_alt': 'Ein Händler und ein Lieferant geben sich im Lager die Hand',
+ 'kurz': 'Ladenhüter kaufen sechs Abnehmer: Ihr Lieferant (Rücknahme gegen Gutschrift), Ihre Kunden und Kollegen, B2B-Restpostenbörsen, Restpostenaufkäufer, Verwerter für den Materialwert und '
+         'gemeinnützige Vermittler als Spende. Fragen Sie in dieser Reihenfolge, denn je weniger Arbeit, desto weniger Geld. Ob sich der Verkauf lohnt, entscheidet eine Rechnung: Bringt die Ware '
+         'heute mehr als Verkäufe und Restwert in einem Jahr minus Lagerkosten? Der Einkaufspreis spielt dabei keine Rolle.',
+ 'kurz_list': 'Sechs Abnehmer, die richtige Reihenfolge und eine Rechnung, die entscheidet.',
+ 'faq': [('Wer kauft Ladenhüter an?',
+          'Ihr Lieferant (Rücknahme gegen Gutschrift abzüglich Gebühr), Ihre Kunden und Kollegen, B2B-Restpostenbörsen, Restpostenaufkäufer, Schrott- und Metallhändler für den Materialwert und '
+          'gemeinnützige Vermittler, wenn Sie spenden.'),
+         ('Wie viel zahlen Restpostenaufkäufer?',
+          'Deutlich weniger als den Einkaufspreis, weil sie das Risiko des Weiterverkaufs tragen. Wie viel, hängt stark von Ware, Zustand und Menge ab. Holen Sie mindestens drei Angebote mit einer '
+          'genauen Artikelliste ein.'),
+         ('Wann lohnt sich der Verkauf eines Ladenhüters?',
+          'Wenn der Erlös heute höher ist als die Verkäufe im nächsten Jahr plus der Restwert in einem Jahr minus die Lagerkosten für dieses Jahr. Der Einkaufspreis gehört nicht in die Rechnung.'),
+         ('Nimmt der Lieferant Ladenhüter zurück?',
+          'Er muss nicht, tut es aber oft bei originalverpackter, aktueller Ware, meist gegen eine Rücknahmegebühr. Ein Tausch gegen Neubestellung gängiger Artikel erhöht die Chance.'),
+         ('Fällt beim Spenden von Ware Umsatzsteuer an?',
+          'Das kann passieren, obwohl kein Geld fließt. Maßgeblich ist der Wert der Ware zum Zeitpunkt der Spende; bei eingeschränkt verkäuflicher Ware darf er gemindert werden, null Euro gelten nur '
+          'für wertlose Ware. Klären Sie das vorher mit Ihrer Steuerberatung.')],
+ 'cta_h': 'Welche Ladenhüter binden bei Ihnen das meiste Geld?',
+ 'cta_p': 'Der Geld-im-Regal-Check zeigt Ihre Ladenhüter sortiert nach Euro, mit Ihrem eigenen Export aus der Warenwirtschaft.',
+ 'cta_href': '../geld-im-regal-check.html',
+ 'cta_btn': 'Zum Geld-im-Regal-Check',
+ 'body': '<h2>Wer kauft Ladenhüter an?</h2>\n'
+         '<p>Es gibt sechs Wege, Ladenhüter zu Geld zu machen. Sie unterscheiden sich darin, wie viel Geld zurückkommt und wie viel Arbeit Sie haben. Faustregel: Je weniger Arbeit, desto weniger '
+         'Geld.</p>\n'
+         '<div class="tw"><table><tr><th>Wer</th><th>Was er nimmt</th><th>Erlös</th><th>Ihr Aufwand</th></tr>\n'
+         '<tr><td><strong>Ihr Lieferant</strong> (Rücknahme)</td><td>Originalverpackte, aktuelle Ware aus seinem Sortiment</td><td>Hoch: Gutschrift abzüglich '
+         'Rücknahmegebühr</td><td>Gering</td></tr>\n'
+         '<tr><td><strong>Ihre Kunden und Kollegen</strong></td><td>Was sie selbst verbauen oder verkaufen</td><td>Mittel bis hoch</td><td>Mittel</td></tr>\n'
+         '<tr><td><strong>B2B-Restpostenbörsen</strong></td><td>Fast alles, verkauft an gewerbliche Wiederverkäufer</td><td>Mittel</td><td>Hoch: Fotos, Angebote, Versand</td></tr>\n'
+         '<tr><td><strong>Restpostenaufkäufer</strong></td><td>Ganze Posten, oft das komplette Paket</td><td>Niedrig</td><td>Sehr gering: Angebot, Abholung, fertig</td></tr>\n'
+         '<tr><td><strong>Verwerter und Schrotthändler</strong></td><td>Ware mit Materialwert, etwa Kupferkabel oder Metallteile</td><td>Nur der Materialwert</td><td>Gering</td></tr>\n'
+         '<tr><td><strong>Gemeinnützige Vermittler</strong> (Spende)</td><td>Fabrikneue, gebrauchsfähige Ware</td><td>Kein Erlös, aber keine Entsorgungskosten</td><td>Gering</td></tr>\n'
+         '</table></div>\n'
+         '<p>Die Tabelle zeigt auch die sinnvolle Reihenfolge: von oben nach unten. Wer gleich zum Restpostenaufkäufer geht, verschenkt oft Geld, das der Lieferant oder ein Stammkunde gezahlt '
+         'hätte.</p>\n'
+         '\n'
+         '<h2>Weg 1: Den Lieferanten fragen</h2>\n'
+         '<p>Der beste Käufer für einen Ladenhüter ist oft der, der ihn Ihnen verkauft hat. Für ihn ist die Ware kein Restposten, sondern Sortiment, das er weiterverkaufen kann. Eine Pflicht zur '
+         'Rücknahme hat er nicht, aber gute Lieferanten machen es, um den Kunden zu halten.</p>\n'
+         '<ul>\n'
+         '<li><strong>Rechnen Sie mit einem Abzug.</strong> Lieferanten verlangen meist eine Rücknahmegebühr für Prüfung und Wiedereinlagerung. Ein Fachgroßhandel nennt in seinen Bedingungen zum '
+         'Beispiel 30 Prozent für Lagerware. Fragen Sie nach, bevor Sie zurückschicken.</li>\n'
+         '<li><strong>Bieten Sie einen Tausch an.</strong> Gutschrift gegen Neubestellung von Artikeln, die bei Ihnen laufen. Das ist für den Lieferanten attraktiver als eine reine '
+         'Rückzahlung.</li>\n'
+         '<li><strong>Bündeln Sie.</strong> Eine Liste mit allen Artikeln eines Lieferanten wirkt besser als zehn einzelne Anfragen. Gute Zeitpunkte sind das Jahresgespräch und die Verhandlung über '
+         'neue Konditionen.</li>\n'
+         '<li><strong>Nur einwandfreie Ware.</strong> Originalverpackt, unbeschädigt, aktueller Stand. Ausgelaufene Modelle nimmt kaum ein Lieferant zurück.</li>\n'
+         '</ul>\n'
+         '<p>Mehr zum Begriff im Glossar: <a href="../glossar.html#lieferantenretoure">Lieferantenretoure</a>.</p>\n'
+         '\n'
+         '<h2>Weg 2: Eigene Kunden und Kollegen</h2>\n'
+         '<p>Bevor Sie Ware für einen Bruchteil abgeben, schauen Sie, wer sie gebrauchen kann. Ein Installateur, der regelmäßig bei Ihnen kauft, nimmt einen Posten Thermostatköpfe vielleicht gern '
+         'mit Projektrabatt. Ein befreundeter Händler in einer anderen Region hat vielleicht genau dafür Nachfrage.</p>\n'
+         '<ul>\n'
+         '<li>Eine kurze Liste „Sonderposten“ an Stammkunden: Artikel, Menge, Preis, Abholung oder Lieferung.</li>\n'
+         '<li>Aktion an der Theke oder im Onlineshop, klar befristet.</li>\n'
+         '<li>Bei Einkaufskooperationen und Verbänden fragen, ob es einen Austausch unter Mitgliedern gibt.</li>\n'
+         '</ul>\n'
+         '<p>Wichtig: Kein Dauerrabatt auf das normale Sortiment. Sonderposten werden als Sonderposten verkauft, sonst lernen Ihre Kunden, auf Preissenkungen zu warten.</p>\n'
+         '\n'
+         '<h2>Weg 3: B2B-Restpostenbörsen</h2>\n'
+         '<p>Auf Restpostenbörsen bieten Händler ihre Posten gewerblichen Wiederverkäufern an. Die bekannteste in Deutschland ist restposten.de, die es seit 1997 gibt. Daneben gibt es '
+         'Auktionsplattformen für Restposten und den Verkauf über eBay an Gewerbekunden.</p>\n'
+         '<p>Sie bekommen hier meist mehr als beim Aufkäufer, weil Sie selbst verkaufen. Dafür machen Sie die Arbeit: Artikel beschreiben, fotografieren, Anfragen beantworten, verpacken, versenden. '
+         'Kalkulieren Sie Gebühren und Ihre Arbeitszeit ehrlich mit. Für ein paar hundert Euro Warenwert lohnt sich der Aufwand selten, für ganze Paletten schon.</p>\n'
+         '\n'
+         '<h2>Weg 4: Restpostenaufkäufer</h2>\n'
+         '<p>Restpostenaufkäufer übernehmen ganze Posten, holen ab und zahlen. Das ist der schnellste Weg, Platz und Geld zu bekommen. Der Preis ist entsprechend niedrig, denn der Aufkäufer trägt '
+         'das Risiko, die Ware weiterverkaufen zu müssen.</p>\n'
+         '<p><strong>So bekommen Sie ein besseres Angebot:</strong></p>\n'
+         '<ol>\n'
+         '<li><strong>Saubere Liste.</strong> Artikelnummer, Hersteller und Herstellernummer oder EAN, Bezeichnung, Menge, Zustand, Verpackung. Dazu ein paar Fotos und die Zahl der Paletten. Je '
+         'genauer die Liste, desto weniger Risikoabschlag.</li>\n'
+         '<li><strong>Mehrere Angebote.</strong> Fragen Sie mindestens drei Aufkäufer. Die Preise gehen oft weit auseinander, weil jeder andere Absatzwege hat.</li>\n'
+         '<li><strong>Paket oder Einzelstücke klären.</strong> Viele Aufkäufer wollen nur die guten Teile. Dann bleiben Sie auf dem Rest sitzen. Verhandeln Sie entweder „alles zusammen“ oder einen '
+         'getrennten Preis für den Rest.</li>\n'
+         '<li><strong>Zahlung vor Abholung.</strong> Ware verlässt Ihr Lager erst, wenn das Geld da ist.</li>\n'
+         '<li><strong>Lieferverträge prüfen.</strong> Manche Hersteller schränken ein, wohin ihre Ware weiterverkauft werden darf. Schauen Sie vorher in Ihre Vereinbarungen.</li>\n'
+         '</ol>\n'
+         '\n'
+         '<h2>Weg 5 und 6: Materialwert und Spende</h2>\n'
+         '<p><strong>Materialwert:</strong> Was nicht mehr als Ware verkäuflich ist, hat manchmal noch einen Rohstoffwert. Kabelreste, Kupfer, Messing oder Edelstahl kaufen Schrott- und '
+         'Metallhändler nach Gewicht an. Das lohnt sich im Elektro- und Sanitärbereich öfter, als man denkt.</p>\n'
+         '<p><strong>Spende:</strong> Fabrikneue Ware, die sich nicht mehr verkaufen lässt, können Sie an gemeinnützige Organisationen geben, statt sie zu entsorgen. Vermittler wie innatura '
+         'übernehmen das und geben die Ware an soziale Einrichtungen weiter. Lesen Sie vorher den Abschnitt zur Umsatzsteuer weiter unten.</p>\n'
+         '\n'
+         '<h2>Wann lohnt sich der Verkauf?</h2>\n'
+         '<p>Die Frage ist nicht „Wie viel habe ich bezahlt?“, sondern: <strong>Bringt mir die Ware heute mehr als in einem Jahr?</strong> Der Einkaufspreis ist weg, egal was Sie tun. Er gehört '
+         'nicht in die Rechnung.</p>\n'
+         '<div class="formel">Verkaufen, wenn: Erlös heute &gt; Verkäufe im nächsten Jahr + Restwert in einem Jahr − Lagerkosten für ein Jahr</div>\n'
+         '<p><strong>Beispiel:</strong> 640 Thermostatköpfe, Einkaufspreis 18 €, also 11.520 € bezahlt. Verkauft werden noch 20 Stück im Jahr zu je 26 €. Ein Restpostenaufkäufer bietet heute 6 € pro '
+         'Stück.</p>\n'
+         '<div class="tw"><table><tr><th>Nach einem Jahr</th><th>Behalten</th><th>Heute verkaufen</th></tr>\n'
+         '<tr><td>Erlös heute</td><td>0 €</td><td>3.840 € (640 × 6 €)</td></tr>\n'
+         '<tr><td>Verkäufe im Jahr</td><td>520 € (20 × 26 €)</td><td>0 €</td></tr>\n'
+         '<tr><td>Restbestand</td><td>620 Stück, höchstens 3.720 € wert (bei 6 €)</td><td>0 €</td></tr>\n'
+         '<tr><td>Lagerkosten (20 % auf 3.840 €)</td><td>− 768 €</td><td>0 €</td></tr>\n'
+         '<tr><td><strong>Ergebnis</strong></td><td><strong>höchstens 3.472 €</strong></td><td><strong>3.840 €</strong></td></tr>\n'
+         '</table></div>\n'
+         '<p>Heute verkaufen bringt rund 370 € mehr. Und das ist der günstigste Fall fürs Behalten. Sinkt der Restpostenpreis in einem Jahr auf 4 €, ist der Restbestand nur noch 2.480 € wert. Dann '
+         'bringt Behalten 2.232 €, also gut 1.600 € weniger als der Verkauf heute. Ladenhüter werden mit der Zeit selten wertvoller.</p>\n'
+         '<p>Die 20 Prozent sind der übliche Faustwert für den <a href="../glossar.html#lagerhaltungskostensatz">Lagerhaltungskostensatz</a> im Handel (15 bis 25 Prozent). Gerechnet wird mit dem '
+         'heutigen Wert der Ware, nicht mit dem Einkaufswert. Wie Sie Ihren eigenen Satz ermitteln, steht im Artikel <a href="lagerkosten-berechnen.html">Lagerhaltungskosten berechnen</a>.</p>\n'
+         '<h3>Wann Behalten richtig ist</h3>\n'
+         '<ul>\n'
+         '<li>Der Artikel verkauft sich noch regelmäßig, nur zu viel davon liegt da. Dann ist es Überbestand, kein Ladenhüter. Verkaufen Sie nur die Menge, die über ein bis zwei Jahre Bedarf '
+         'hinausgeht. Mehr dazu im Artikel <a href="ueberbestand-abbauen.html">Überbestand abbauen</a>.</li>\n'
+         '<li>Es ist ein Saisonartikel, und die Saison kommt wieder.</li>\n'
+         '<li>Ein wichtiger Kunde braucht das Teil ab und zu, und ohne es verlieren Sie den Auftrag. Dann bewusst behalten und so markieren.</li>\n'
+         '</ul>\n'
+         '\n'
+         '<h2>Umsatzsteuer und Bilanz: Was Sie wissen sollten</h2>\n'
+         '<p><strong>Verkauf unter Einkaufspreis:</strong> Das ist ein ganz normaler Verkauf. Umsatzsteuer fällt auf den tatsächlichen Verkaufspreis an.</p>\n'
+         '<p><strong>Spende:</strong> Hier wird es tückisch. Eine Sachspende aus dem Betrieb kann Umsatzsteuer auslösen, obwohl kein Geld fließt. Grundlage ist laut Finanzverwaltung der Wert der '
+         'Ware zum Zeitpunkt der Spende, nicht der ursprüngliche Einkaufspreis. Ist die Ware nur noch eingeschränkt verkäuflich, darf der Wert gemindert werden. Null Euro gelten nur für wertlose '
+         'Ware. Klären Sie Spenden deshalb vorher mit Ihrer Steuerberatung.</p>\n'
+         '<p><strong>Bilanz:</strong> Ware im Lager muss zum Bilanzstichtag mit dem niedrigeren Wert angesetzt werden, wenn sie am Markt weniger bringt als bezahlt (<a '
+         'href="../glossar.html#niederstwertprinzip">Niederstwertprinzip</a>). Ladenhüter sind in den Büchern also oft schon abgewertet, und der Verkauf kostet weniger Gewinn als befürchtet. '
+         'Steuerlich gelten eigene Regeln. Auch das gehört vor dem Jahresabschluss in das Gespräch mit der Steuerberatung.</p>\n'
+         '<p>Dieser Abschnitt ersetzt keine Steuerberatung. Er soll Ihnen helfen, die richtigen Fragen zu stellen.</p>\n'
+         '\n'
+         '<h2>Fünf Fehler, die Geld kosten</h2>\n'
+         '<ol>\n'
+         '<li><strong>Mit dem Einkaufspreis rechnen.</strong> „Für 6 Euro gebe ich den nicht her“ ist der häufigste Grund, warum Ladenhüter Jahre liegen.</li>\n'
+         '<li><strong>Zu lange warten.</strong> Jedes Jahr kostet Lagerkosten, und der Preis, den jemand zahlt, sinkt.</li>\n'
+         '<li><strong>Nur die Rosinen abgeben.</strong> Wer dem Aufkäufer die guten Teile verkauft, bleibt auf dem schwer verkäuflichen Rest sitzen.</li>\n'
+         '<li><strong>Den Lieferanten nicht fragen.</strong> Die Rücknahme ist oft der Weg mit dem höchsten Erlös.</li>\n'
+         '<li><strong>Danach nachbestellen.</strong> Ohne <a href="../glossar.html#bestellsperre">Bestellsperre</a> landet derselbe Artikel ein paar Monate später wieder im Regal.</li>\n'
+         '</ol>\n'
+         '\n'
+         '<h2>So gehen Sie vor</h2>\n'
+         '<ol>\n'
+         '<li>Liste ziehen: alle Artikel mit mehr als 180 Tagen ohne Verkauf, sortiert nach Bestandswert. So finden Sie die größten Brocken zuerst. Wie das geht, steht im Leitfaden <a '
+         'href="ladenhueter-abbauen.html">Ladenhüter erkennen und abbauen</a>.</li>\n'
+         '<li>Saisonware, neue Artikel und bewusst gehaltene Teile aussortieren.</li>\n'
+         '<li>Für die ersten 20 Artikel den Lieferanten fragen.</li>\n'
+         '<li>Was zurückkommt, an Stammkunden anbieten. Was übrig bleibt: Restpostenbörse oder drei Angebote von Aufkäufern.</li>\n'
+         '<li>Für jeden verkauften Artikel die Nachbestellung sperren.</li>\n'
+         '<li>Den Rest verwerten oder, nach Rücksprache mit der Steuerberatung, spenden.</li>\n'
+         '</ol>\n'
+         '<p>Viele Händler machen das einmal im Jahr vor der <a href="../glossar.html#inventur">Inventur</a>. Besser ist es zweimal im Jahr: Dann sind die Posten kleiner und die Preise noch '
+         'besser.</p>\n'},
 ]
