@@ -309,3 +309,142 @@ ARTICLES += [
 'cta_h': 'Was kostet Ihr Lager im Jahr?', 'cta_p': 'Der kostenlose Lagerkosten-Rechner braucht vier Zahlen aus Ihrem Jahresabschluss und Ihren Lagerkostensatz. Ohne Anmeldung, Ihre Zahlen bleiben in Ihrem Browser.', 'cta_href': '../rechner.html', 'cta_btn': 'Zum Lagerkosten-Rechner',
 },
 ]
+
+ARTICLES += [
+{'slug': 'bestandsfuehrung-grosshandel',
+ 'title': 'Bestandsführung im Großhandel: Was dazugehört, typische Fehler · Bestands-Manager.com',
+ 'h1': 'Bestandsführung im Großhandel: Was dazugehört und welche Fehler Geld kosten',
+ 'desc': 'Was gehört zu einer sauberen Bestandsführung im Großhandel? Stammdaten, Buchungen, Bestandsarten, Bewertung, Abgleich und Kennzahlen, dazu die typischen Fehler, ein Rechenbeispiel und ein Vorgehen in sechs Schritten.',
+ 'date': '2026-12-15', 'date_de': '15. Dezember 2026',
+ 'about': ['Bestandsführung', 'Großhandel', 'Stammdaten', 'Inventur', 'Warenwirtschaftssystem'],
+ 'img': 'lagerleiter-im-aufgeraeumten-lager',
+ 'img_alt': 'Ein Lagerleiter geht durch ein aufgeräumtes Lager eines Sanitär-Großhandels',
+ 'kurz': 'Bestandsführung heißt: Der Bestand im System stimmt mit dem Regal überein, und zwar nach Menge und Wert. Dazu gehören sechs Bausteine: saubere Stammdaten, jede Bewegung sofort gebucht, getrennte Bestandsarten (verfügbar, reserviert, gesperrt), eine nachvollziehbare Bewertung, regelmäßiges Zählen und ein paar Kennzahlen. Die teuersten Fehler sind unscheinbar: falsche Mengeneinheiten, nicht gebuchte Wareneingänge, fehlende Einkaufspreise und Umbuchungen, die als Verkauf zählen. Wer dem Systembestand nicht traut, bestellt „zur Sicherheit“ mehr. Das kann schnell sechsstellige Beträge binden (Rechenbeispiel unten).',
+ 'kurz_list': 'Sechs Bausteine, die teuersten Fehler, ein Rechenbeispiel und sechs Schritte.',
+ 'faq': [('Was gehört zur Bestandsführung im Großhandel?',
+          'Gepflegte Stammdaten, das sofortige Buchen aller Zu- und Abgänge, getrennte Bestandsarten (verfügbar, reserviert, gesperrt), eine nachvollziehbare Bewertung, regelmäßiges Zählen mit Abgleich und wenige Kennzahlen wie Bestandswert, Reichweite und Bestandsalter.'),
+         ('Was ist der Unterschied zwischen Bestandsführung und Disposition?',
+          'Die Bestandsführung sorgt dafür, dass der Bestand im System stimmt. Die Disposition entscheidet, wann und wie viel nachbestellt wird. Die Disposition kann nur so gut sein wie die Zahlen, die die Bestandsführung liefert.'),
+         ('Woher kommen negative Bestände im Warenwirtschaftssystem?',
+          'Meist wurde ein Wareneingang nicht oder zu spät gebucht, die Ware aber schon verkauft. Seltener sind es falsche Einheiten oder Buchungen auf den falschen Artikel. Negative Bestände nicht einfach auf null setzen, sondern die Ursache klären.'),
+         ('Wie prüfe ich schnell, ob mein Bestand im System plausibel ist?',
+          'Rechnen Sie für alle Artikel Bestand mal Einkaufspreis und vergleichen Sie die Summe mit dem Inventurwert der letzten Inventur (in der Bilanz sind Abwertungen schon abgezogen). Weicht sie um mehr als zehn Prozent ab, ohne dass Abwertungen das erklären, stimmt etwas Grundsätzliches nicht, meist Einheiten oder doppelte Zeilen.'),
+         ('Brauche ich für eine permanente Inventur eine besondere Bestandsführung?',
+          'Ja. Vereinfacht gesagt müssen alle Zu- und Abgänge einzeln nach Tag, Art und Menge mit Belegen gebucht sein, jeder Artikel muss mindestens einmal im Geschäftsjahr gezählt und die Zählung protokolliert werden. Die Einzelheiten klären Sie mit Ihrer Steuerberatung.')],
+ 'cta_h': 'Wie sauber sind Ihre Bestandsdaten?',
+ 'cta_p': 'Der Geld-im-Regal-Check prüft Ihren Export zuerst mit einer Ampel auf Summenzeilen, doppelte Nummern, fehlende Preise und negative Bestände. Danach zeigt er Ladenhüter, Überbestand und knappe Artikel. 49 € inkl. MwSt., mit Ihrem eigenen Export aus der Warenwirtschaft.',
+ 'cta_href': '../geld-im-regal-check.html',
+ 'cta_btn': 'Zum Geld-im-Regal-Check',
+ 'body': '''<h2>Was Bestandsführung ist und was nicht</h2>
+<p><strong>Bestandsführung</strong> bedeutet: Jede Bewegung im Lager wird so erfasst, dass der Bestand im System jederzeit mit dem Bestand im Regal übereinstimmt, nach Menge und nach Wert. Das ist die Grundlage für alles andere.</p>
+<p>Davon zu trennen ist die <a href="../glossar.html#disposition">Disposition</a>. Sie entscheidet, wann und wie viel nachbestellt wird. Beides wird oft in einen Topf geworfen. Dabei gilt eine einfache Reihenfolge: Erst muss der Bestand stimmen, dann lohnt es sich, über Meldebestände und Bestellmengen nachzudenken. Ein Bestellvorschlag auf falschen Zahlen ist nur ein schnell erzeugter Fehler.</p>
+
+<h2>Die sechs Bausteine im Überblick</h2>
+<div class="tw"><table><tr><th>Baustein</th><th>Was dazugehört</th><th>Woran Sie erkennen, dass es hakt</th></tr>
+<tr><td><strong>1. Stammdaten</strong></td><td>Artikelnummer, Bezeichnung, Mengeneinheit, Einkaufspreis, Lieferant, Lieferzeit, Mindestbestellmenge</td><td>Artikel ohne Preis, Lieferzeiten von vor Jahren, Artikel doppelt angelegt</td></tr>
+<tr><td><strong>2. Buchungen</strong></td><td>Wareneingang, Verkauf, Retoure, Umbuchung, Entnahme, Verschrottung, jeweils am selben Tag</td><td>Negative Bestände, Ware ist da, aber „nicht im System“</td></tr>
+<tr><td><strong>3. Bestandsarten</strong></td><td>Lagerbestand, reservierter, gesperrter und verfügbarer Bestand getrennt</td><td>Verkauft wird, was schon einem anderen Kunden zugesagt ist</td></tr>
+<tr><td><strong>4. Bewertung</strong></td><td>Einstandspreis je Artikel, einheitliche Methode, Abwertung von Altware</td><td>Lagerwert laut Liste passt nicht zur Bilanz</td></tr>
+<tr><td><strong>5. Abgleich</strong></td><td>Inventur am Stichtag oder rollierendes Zählen, Differenzen klären</td><td>Hohe Inventurdifferenzen, die niemand erklären kann</td></tr>
+<tr><td><strong>6. Kennzahlen</strong></td><td>Bestandswert, Reichweite, Lagerumschlag, Bestandsalter, regelmäßig angeschaut</td><td>Der Lagerwert ist nur einmal im Jahr bekannt, bei der Bilanz</td></tr>
+</table></div>
+
+<h2>Baustein 1: Stammdaten, das Fundament</h2>
+<p>Die <a href="../glossar.html#stammdaten">Stammdaten</a> ändern sich selten, wirken aber auf jede Buchung und jede Bestellung. Im technischen Großhandel sind drei Felder besonders heikel:</p>
+<ul>
+<li><strong>Die <a href="../glossar.html#mengeneinheit">Mengeneinheit</a>.</strong> Kabel in Metern, Rohr in Stangen, Schrauben in Paketen zu 100 oder 200 Stück. Stimmen Lagereinheit und Preiseinheit nicht überein, ist der Bestandswert um ein Vielfaches falsch (Rechenbeispiel weiter unten).</li>
+<li><strong>Der Einkaufspreis.</strong> Fehlt er oder steht er auf null, ist der Bestand rechnerisch nichts wert. Solche Artikel fallen in jeder Auswertung durchs Raster, egal wie lange sie liegen.</li>
+<li><strong>Die Lieferzeit.</strong> Sie wird einmal beim Anlegen eingetragen und dann vergessen. Hat sich die echte Lieferzeit verdoppelt, kommt der Meldebestand zu spät. Wie Sie ihn richtig setzen, steht im Artikel <a href="sicherheitsbestand-meldebestand-berechnen.html">Sicherheitsbestand und Meldebestand berechnen</a>.</li>
+</ul>
+
+<h2>Baustein 2: Jede Bewegung sofort buchen</h2>
+<p>Der häufigste Grund für falsche Bestände ist kein Diebstahl, sondern Zeitverzug. Die Ware ist angekommen, der Lieferschein liegt aber noch zwei Tage auf dem Schreibtisch. In der Zwischenzeit verkauft der Innendienst die Ware, und der Bestand rutscht ins Minus.</p>
+<p>Klare Regeln helfen:</p>
+<ul>
+<li><strong>Wareneingang am selben Tag buchen.</strong> Was nicht gebucht ist, wird nicht eingelagert, sondern bleibt in einer markierten Zone.</li>
+<li><strong>Umbuchungen nicht als Verkauf.</strong> Eine Umlagerung zwischen zwei Lagerorten ist kein Abgang an einen Kunden. Läuft sie über die Verkaufsbuchung, wirkt der Artikel lebendiger, als er ist, und Ladenhüter bleiben unentdeckt.</li>
+<li><strong>Interne Entnahmen erfassen.</strong> Material für die eigene Werkstatt, Muster für den Außendienst, Ersatz bei Reklamationen. Kleinigkeiten, die sich über das Jahr zu echten Differenzen summieren.</li>
+<li><strong>Kundenretouren prüfen, dann buchen.</strong> Erst nach Sichtprüfung zurück in den verfügbaren Bestand. Beschädigte Ware gehört in den gesperrten Bestand.</li>
+</ul>
+
+<h2>Baustein 3: Bestandsarten auseinanderhalten</h2>
+<p>Ein Bestand von 100 Stück sagt wenig, wenn unklar ist, wofür sie da sind. Die meisten Warenwirtschaften unterscheiden:</p>
+<ul>
+<li><strong>Lagerbestand:</strong> alles, was physisch da ist.</li>
+<li><strong><a href="../glossar.html#reservierter-bestand">Reservierter Bestand</a>:</strong> schon für Kundenaufträge vorgesehen.</li>
+<li><strong><a href="../glossar.html#gesperrter-bestand">Gesperrter Bestand</a>:</strong> beschädigt, in Prüfung, reklamiert.</li>
+<li><strong><a href="../glossar.html#verfuegbarer-bestand">Verfügbarer Bestand</a>:</strong> was wirklich für neue Aufträge bereitsteht.</li>
+</ul>
+<p>Für Zusagen an Kunden zählt der verfügbare Bestand. Für den Bestandswert und die Kapitalbindung zählt der gesamte Lagerbestand, denn auch reservierte und gesperrte Ware ist bezahlt. Schauen Sie sich den gesperrten Bestand einmal im Monat an. Dort liegt oft Ware, die längst an den Lieferanten zurückgehört und deren Reklamationsfrist leise abläuft.</p>
+
+<h2>Baustein 4: Nachvollziehbar bewerten</h2>
+<p>Der Wert eines Artikels im Lager ist Menge mal Preis. Welcher Preis, sollte einheitlich geregelt sein. Üblich ist der <a href="../glossar.html#einstandspreis">Einstandspreis</a>: Einkaufspreis plus Bezugskosten wie Fracht, abzüglich Rabatte und Skonto. Viele Systeme führen dafür einen <a href="../glossar.html#gleitender-durchschnittspreis">gleitenden Durchschnittspreis</a>, der sich mit jedem Wareneingang anpasst.</p>
+<p>Zum Bilanzstichtag gilt das <a href="../glossar.html#niederstwertprinzip">Niederstwertprinzip</a>: Ist Ware am Markt weniger wert als bezahlt, wird sie abgewertet. Für Ihre Entscheidungen im Alltag gilt dasselbe: Ob Sie einen Ladenhüter verkaufen, entscheiden Sie mit dem heutigen Verwertungswert, nicht mit dem Einkaufspreis. Welche Bewertung steuerlich für Sie gilt, klären Sie mit Ihrer Steuerberatung.</p>
+
+<h2>Baustein 5: Zählen und abgleichen</h2>
+<p>Auch die beste Buchung braucht eine Kontrolle durch Zählen. Kaufleute müssen ihren Bestand zum Schluss jedes Geschäftsjahres durch eine <a href="../glossar.html#inventur">Inventur</a> erfassen. Statt alles am Stichtag zu zählen, ist auch eine <a href="../glossar.html#permanente-inventur-und-stichprobeninventur">permanente Inventur</a> möglich. Sie setzt aber eine saubere Bestandsführung voraus: Vereinfacht gesagt müssen alle Zu- und Abgänge einzeln nach Tag, Art und Menge mit Belegen gebucht sein, jeder Artikel muss mindestens einmal im Geschäftsjahr gezählt und die Zählung mit Datum und Unterschrift festgehalten werden. Ob das für Ihr Lager passt, klären Sie vorher mit Ihrer Steuerberatung.</p>
+<p>Unabhängig von der Pflicht lohnt sich das Zählen unter dem Jahr: Zählen Sie Ihre A-Artikel und alle Artikel mit negativem oder auffälligem Bestand häufiger. Jede <a href="../glossar.html#inventurdifferenz">Inventurdifferenz</a> wird geklärt, nicht nur ausgebucht. Wer nur korrigiert, korrigiert nächstes Jahr dieselbe Differenz noch einmal.</p>
+<p>Wie Sie den Bestand vor dem Stichtag aufräumen, damit weniger gezählt und weniger abgewertet werden muss, steht im Leitfaden <a href="ladenhueter-abbauen.html">Ladenhüter erkennen und abbauen</a>.</p>
+
+<h2>Baustein 6: Vier Kennzahlen reichen</h2>
+<p>Bestandsführung ist kein Selbstzweck. Sie soll zeigen, wo das Geld liegt. Dafür reichen vier Kennzahlen, alle aus dem Export Ihrer Warenwirtschaft:</p>
+<ul>
+<li><strong><a href="../glossar.html#bestandswert">Bestandswert</a></strong> (Bestand × Einkaufspreis): wo das Geld steckt.</li>
+<li><strong><a href="../glossar.html#reichweite">Reichweite</a></strong> (Bestand ÷ Verkauf pro Tag): wo zu viel oder zu wenig liegt. Über 180 Tage ist Überbestand, unter Lieferzeit plus etwa eine Woche wird es knapp.</li>
+<li><strong><a href="lagerumschlag-berechnen.html">Lagerumschlag</a></strong> (Wareneinsatz ÷ durchschnittlicher Bestand): wie schnell das Lager insgesamt dreht.</li>
+<li><strong><a href="../glossar.html#bestandsalter">Bestandsalter</a></strong> (Tage seit dem letzten Verkauf): was gar nicht mehr läuft. Ab 180 Tagen ohne Verkauf ist ein Artikel ein Ladenhüter, bei langsam drehenden Ersatzteilen ab 365 Tagen.</li>
+</ul>
+
+<h2>Rechenbeispiel: Was ungenaue Bestände kosten</h2>
+<p>Die folgenden Zahlen sind ein <strong>Beispiel</strong> für einen Großhändler mit 4,2 Mio. € Wareneinsatz im Jahr und einem <a href="../glossar.html#lagerhaltungskostensatz">Lagerhaltungskostensatz</a> von 20 Prozent.</p>
+<h3>Fehler 1: Eine falsche Mengeneinheit</h3>
+<p>Ein Installationskabel wird im Lager in Metern geführt. Der Einkaufspreis von 85 € gilt aber für einen Ring zu 100 Metern. Im Lager liegen 3.000 Meter.</p>
+<div class="tw"><table><tr><th></th><th>Rechnung</th><th>Bestandswert</th></tr>
+<tr><td>Falsch (Preis je Ring als Preis je Meter)</td><td>3.000 × 85 €</td><td>255.000 €</td></tr>
+<tr><td>Richtig</td><td>3.000 ÷ 100 × 85 €</td><td>2.550 €</td></tr>
+<tr><td><strong>Fehler</strong></td><td></td><td><strong>252.450 €</strong></td></tr>
+</table></div>
+<p>Ein einziger Artikel verfälscht den Lagerwert um über eine Viertelmillion. Jede Auswertung, die nach Bestandswert sortiert, zeigt diesen Artikel ganz oben, und die wirklich teuren Ladenhüter rutschen nach unten.</p>
+<h3>Fehler 2: Puffer aus Misstrauen</h3>
+<p>Wenn Disponenten dem Systembestand nicht trauen, bestellen sie früher und mehr, „damit nichts passiert“. Nehmen wir an, das sind im Schnitt 14 Tage zusätzlicher Bestand über das ganze Sortiment.</p>
+<div class="tw"><table><tr><th>Schritt</th><th>Rechnung</th><th>Ergebnis</th></tr>
+<tr><td>Wareneinsatz pro Tag</td><td>4.200.000 € ÷ 365</td><td>rund 11.507 €</td></tr>
+<tr><td>Zusätzlicher Bestand</td><td>11.507 € × 14 Tage</td><td>rund 161.000 €</td></tr>
+<tr><td>Lagerkosten dafür pro Jahr</td><td>161.000 € × 20 %</td><td>rund 32.200 €</td></tr>
+</table></div>
+<p>Rund 161.000 Euro gebundenes Kapital und gut 32.000 Euro Kosten im Jahr, nur weil die Zahlen im System nicht verlässlich sind. Dieses Geld holen Sie nicht mit einer neuen Software zurück, sondern mit sauberer Bestandsführung. Wie sich der Kostensatz zusammensetzt, steht im Artikel <a href="lagerkosten-berechnen.html">Lagerhaltungskosten berechnen</a>.</p>
+
+<h2>Die schnelle Plausibilitätsprüfung</h2>
+<p>Bevor Sie irgendetwas auswerten oder entscheiden: Ziehen Sie eine Artikelliste mit Bestand und Einkaufspreis, rechnen Sie für jeden Artikel Bestand × Preis und addieren Sie alles. Liegt die Summe nahe am Inventurwert Ihrer letzten Inventur, passt die Liste. Wenn Sie nur die Bilanz zur Hand haben: Dort sind Abwertungen auf Altware schon abgezogen, und der Bestand war am Stichtag ein anderer als heute. Rechnen Sie also mit etwas Abstand zu den <a href="../glossar.html#vorraete">Vorräten</a>. Weicht die Summe um mehr als zehn Prozent ab, ohne dass größere Abwertungen oder ein deutlich anderer Bestand das erklären, stimmt etwas Grundsätzliches nicht. Fast immer sind es Einheiten, doppelte Zeilen oder eine <a href="../glossar.html#summenzeile">Summenzeile</a> am Ende der Liste, die mitgezählt wurde.</p>
+
+<h2>Wo Perfektion sich nicht lohnt</h2>
+<p>Saubere Bestandsführung heißt nicht, jede Schraube einzeln zu verfolgen. Seien Sie ehrlich mit dem Aufwand:</p>
+<ul>
+<li><strong>Billige Kleinteile</strong> wie Dübel, Kabelbinder oder Unterlegscheiben in großen Gebinden: Hier reicht oft ein einfaches Zwei-Behälter-Prinzip. Ist der erste Behälter leer, wird nachbestellt. Wichtig ist nur, dass der Wert grob stimmt.</li>
+<li><strong>Streckengeschäft:</strong> Ware, die direkt vom Lieferanten zum Kunden geht, berührt Ihr Lager nicht und gehört nicht in die Bestandsführung.</li>
+<li><strong>Genauigkeit ersetzt keine Entscheidung.</strong> Ein exakt gebuchter Ladenhüter bleibt ein Ladenhüter. Die Bestandsführung zeigt das Problem, lösen müssen Sie es mit Bestellsperre, Rückgabe oder Abverkauf.</li>
+</ul>
+<p>Konzentrieren Sie die Sorgfalt dort, wo das Geld liegt: bei den Artikeln mit hohem Bestandswert und bei den A-Artikeln, die nie fehlen dürfen.</p>
+
+<h2>Sieben typische Fehler in der Bestandsführung</h2>
+<ol>
+<li><strong>Wareneingänge zu spät buchen.</strong> Folge: negative Bestände und Verkäufe ohne Deckung.</li>
+<li><strong>Negative Bestände auf null setzen.</strong> Die Zahl sieht danach besser aus, die Ursache bleibt.</li>
+<li><strong>Mengeneinheiten nicht prüfen.</strong> Ein Einheitenfehler verfälscht den Lagerwert um ein Vielfaches.</li>
+<li><strong>Artikel ohne Einkaufspreis.</strong> Sie erscheinen wertlos und fallen aus jeder Auswertung.</li>
+<li><strong>Umbuchungen und Entnahmen als Verkauf.</strong> Ladenhüter sehen aus, als würden sie laufen.</li>
+<li><strong>Gesperrten Bestand vergessen.</strong> Reklamationsware liegt, bis die Frist beim Lieferanten abgelaufen ist.</li>
+<li><strong>Nur einmal im Jahr hinschauen.</strong> Wer den Bestand nur bei der Inventur sieht, findet Fehler, wenn sie längst teuer geworden sind.</li>
+</ol>
+
+<h2>So gehen Sie vor: sechs Schritte</h2>
+<ol>
+<li><strong>Export ziehen.</strong> Eine Zeile pro Artikel mit Nummer, Bezeichnung, Bestand, Einkaufspreis, Verkauf der letzten 12 Monate und Datum des letzten Verkaufs. Stichtag notieren.</li>
+<li><strong>Plausibilität prüfen.</strong> Summe Bestand × Preis gegen den Inventurwert der letzten Inventur. Bei mehr als zehn Prozent Abweichung, die Abwertungen nicht erklären, erst die Ursache suchen.</li>
+<li><strong>Fehlerliste abarbeiten.</strong> Artikel ohne Preis, mit negativem Bestand, mit doppelter Nummer und mit verdächtig hohem Bestandswert. Die 20 größten zuerst.</li>
+<li><strong>Buchungsregeln festlegen.</strong> Wareneingang am selben Tag, Umbuchungen getrennt vom Verkauf, Retouren erst nach Prüfung. Schriftlich, kurz, für alle im Lager und Innendienst.</li>
+<li><strong>Zählrhythmus einführen.</strong> A-Artikel und auffällige Artikel häufiger zählen, Differenzen klären und notieren, woher sie kamen.</li>
+<li><strong>Monatlich die vier Kennzahlen anschauen.</strong> Bestandswert, Reichweite, Lagerumschlag, Bestandsalter. Wer das jeden Monat macht, sieht Fehler, solange sie noch klein sind.</li>
+</ol>
+<p>Wie Sie mit dem Export und Excel weiterarbeiten, ohne neue Software zu kaufen, steht im Artikel <a href="bestandsoptimierung-ohne-software.html">Bestände senken ohne neue Software</a>. Ausführlich mit durchgehendem Beispiel aus dem Sanitär-Großhandel erklärt das Praxisbuch <a href="../buch.html">„Geld im Regal“</a>, wie Sie die Daten aus Ihrer Warenwirtschaft holen, prüfen und auswerten.</p>'''},
+]
