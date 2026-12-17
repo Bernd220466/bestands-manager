@@ -15,6 +15,7 @@ Inhaber: Bernd Schäfer, Dipl.-Betriebswirt (FH), Erfahrung im Bestandsmanagemen
 
 ## Wissen und Werkzeuge
 
+- [Ladenhüter vor der Inventur abbauen](https://bestands-manager.com/wissen/ladenhueter-vor-der-inventur-abbauen.html): drei Wochen, drei Schritte – Liste ziehen, die teuersten 20 entscheiden, den Rest kennzeichnen
 - [Ladenhüter erkennen und abbauen](https://bestands-manager.com/wissen/ladenhueter-abbauen.html): ab 180 Tagen ohne Verkauf, sieben Wege zum Abbau, Rechenbeispiel
 - [Überbestand abbauen, ohne zu verramschen](https://bestands-manager.com/wissen/ueberbestand-abbauen.html): Reichweite über 180 Tage, Ziel 90 Tage, fünf Schritte
 - [Sicherheitsbestand und Meldebestand berechnen](https://bestands-manager.com/wissen/sicherheitsbestand-meldebestand-berechnen.html): Formel, Rechenbeispiel, Faustregel nach ABC-Klasse
