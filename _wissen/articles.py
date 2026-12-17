@@ -318,8 +318,8 @@ ARTICLES += [
  'about': ['Ladenhüter', 'Restposten', 'Lieferantenretoure', 'Kapitalbindung'],
  'img': 'haendedruck-mit-lieferant',
  'img_alt': 'Ein Händler und ein Lieferant geben sich im Lager die Hand',
- 'kurz': 'Ladenhüter kaufen sechs Abnehmer: Ihr Lieferant (Rücknahme gegen Gutschrift), Ihre Kunden und Kollegen, B2B-Restpostenbörsen, Restpostenaufkäufer, Verwerter für den Materialwert und '
-         'gemeinnützige Vermittler als Spende. Fragen Sie in dieser Reihenfolge, denn je weniger Arbeit, desto weniger Geld. Ob sich der Verkauf lohnt, entscheidet eine Rechnung: Bringt die Ware '
+ 'kurz': 'Für Ladenhüter gibt es sechs Abnehmer: Ihr Lieferant (Rücknahme gegen Gutschrift), Ihre Kunden und Kollegen, B2B-Restpostenbörsen, Restpostenaufkäufer, Verwerter für den Materialwert und '
+         'gemeinnützige Vermittler als Spende. Fragen Sie in dieser Reihenfolge: Oben ist der Erlös meist am höchsten. Ob sich der Verkauf lohnt, entscheidet eine Rechnung: Bringt die Ware '
          'heute mehr als Verkäufe und Restwert in einem Jahr minus Lagerkosten? Der Einkaufspreis spielt dabei keine Rolle.',
  'kurz_list': 'Sechs Abnehmer, die richtige Reihenfolge und eine Rechnung, die entscheidet.',
  'faq': [('Wer kauft Ladenhüter an?',
@@ -340,8 +340,8 @@ ARTICLES += [
  'cta_href': '../geld-im-regal-check.html',
  'cta_btn': 'Zum Geld-im-Regal-Check',
  'body': '<h2>Wer kauft Ladenhüter an?</h2>\n'
-         '<p>Es gibt sechs Wege, Ladenhüter zu Geld zu machen. Sie unterscheiden sich darin, wie viel Geld zurückkommt und wie viel Arbeit Sie haben. Faustregel: Je weniger Arbeit, desto weniger '
-         'Geld.</p>\n'
+         '<p>Es gibt sechs Wege, Ladenhüter zu Geld zu machen. Sie unterscheiden sich darin, wie viel Geld zurückkommt und wie viel Arbeit Sie haben. Faustregel: Wer Ihnen mehr Arbeit abnimmt, zahlt meist weniger. '
+         'Die große Ausnahme ist Ihr Lieferant. Deshalb fragen Sie ihn zuerst.</p>\n'
          '<div class="tw"><table><tr><th>Wer</th><th>Was er nimmt</th><th>Erlös</th><th>Ihr Aufwand</th></tr>\n'
          '<tr><td><strong>Ihr Lieferant</strong> (Rücknahme)</td><td>Originalverpackte, aktuelle Ware aus seinem Sortiment</td><td>Hoch: Gutschrift abzüglich '
          'Rücknahmegebühr</td><td>Gering</td></tr>\n'
@@ -379,7 +379,7 @@ ARTICLES += [
          '<p>Wichtig: Kein Dauerrabatt auf das normale Sortiment. Sonderposten werden als Sonderposten verkauft, sonst lernen Ihre Kunden, auf Preissenkungen zu warten.</p>\n'
          '\n'
          '<h2>Weg 3: B2B-Restpostenbörsen</h2>\n'
-         '<p>Auf Restpostenbörsen bieten Händler ihre Posten gewerblichen Wiederverkäufern an. Die bekannteste in Deutschland ist restposten.de, die es seit 1997 gibt. Daneben gibt es '
+         '<p>Auf Restpostenbörsen bieten Händler ihre Posten gewerblichen Wiederverkäufern an. Die bekannteste in Deutschland ist restposten.de. Daneben gibt es '
          'Auktionsplattformen für Restposten und den Verkauf über eBay an Gewerbekunden.</p>\n'
          '<p>Sie bekommen hier meist mehr als beim Aufkäufer, weil Sie selbst verkaufen. Dafür machen Sie die Arbeit: Artikel beschreiben, fotografieren, Anfragen beantworten, verpacken, versenden. '
          'Kalkulieren Sie Gebühren und Ihre Arbeitszeit ehrlich mit. Für ein paar hundert Euro Warenwert lohnt sich der Aufwand selten, für ganze Paletten schon.</p>\n'
@@ -408,7 +408,7 @@ ARTICLES += [
          '<p>Die Frage ist nicht „Wie viel habe ich bezahlt?“, sondern: <strong>Bringt mir die Ware heute mehr als in einem Jahr?</strong> Der Einkaufspreis ist weg, egal was Sie tun. Er gehört '
          'nicht in die Rechnung.</p>\n'
          '<div class="formel">Verkaufen, wenn: Erlös heute &gt; Verkäufe im nächsten Jahr + Restwert in einem Jahr − Lagerkosten für ein Jahr</div>\n'
-         '<p><strong>Beispiel:</strong> 640 Thermostatköpfe, Einkaufspreis 18 €, also 11.520 € bezahlt. Verkauft werden noch 20 Stück im Jahr zu je 26 €. Ein Restpostenaufkäufer bietet heute 6 € pro '
+         '<p><strong>Beispiel:</strong> 640 Thermostatköpfe, Einkaufspreis 18 € netto, also 11.520 € bezahlt. Verkauft werden noch 20 Stück im Jahr zu je 26 € netto. Ein Restpostenaufkäufer bietet heute 6 € netto pro '
          'Stück.</p>\n'
          '<div class="tw"><table><tr><th>Nach einem Jahr</th><th>Behalten</th><th>Heute verkaufen</th></tr>\n'
          '<tr><td>Erlös heute</td><td>0 €</td><td>3.840 € (640 × 6 €)</td></tr>\n'
@@ -423,8 +423,8 @@ ARTICLES += [
          'heutigen Wert der Ware, nicht mit dem Einkaufswert. Wie Sie Ihren eigenen Satz ermitteln, steht im Artikel <a href="lagerkosten-berechnen.html">Lagerhaltungskosten berechnen</a>.</p>\n'
          '<h3>Wann Behalten richtig ist</h3>\n'
          '<ul>\n'
-         '<li>Der Artikel verkauft sich noch regelmäßig, nur zu viel davon liegt da. Dann ist es Überbestand, kein Ladenhüter. Verkaufen Sie nur die Menge, die über ein bis zwei Jahre Bedarf '
-         'hinausgeht. Mehr dazu im Artikel <a href="ueberbestand-abbauen.html">Überbestand abbauen</a>.</li>\n'
+         '<li>Der Artikel verkauft sich noch regelmäßig, nur zu viel davon liegt da. Dann ist es Überbestand, kein Ladenhüter. Den Teil über Ihrer Ziel-Reichweite bauen Sie meist günstiger über einen Bestellstopp ab. An Aufkäufer verkaufen lohnt sich nur für die Menge, die Sie auch in ein bis zwei Jahren '
+         'nicht loswerden. Mehr dazu im Artikel <a href="ueberbestand-abbauen.html">Überbestand abbauen</a>.</li>\n'
          '<li>Es ist ein Saisonartikel, und die Saison kommt wieder.</li>\n'
          '<li>Ein wichtiger Kunde braucht das Teil ab und zu, und ohne es verlieren Sie den Auftrag. Dann bewusst behalten und so markieren.</li>\n'
          '</ul>\n'
