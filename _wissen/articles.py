@@ -14,7 +14,7 @@ ARTICLES = [
 <p>Viele Händler zählen zum 31. Dezember. Bei der <a href="../glossar.html#inventur">Inventur</a> wird jeder Artikel gezählt und bewertet, auch der Karton, der seit zwei Jahren im obersten Regal steht. Drei Gründe, die Ladenhüter vorher anzugehen:</p>
 <ul>
 <li><strong>Weniger zählen.</strong> Was vor dem Stichtag das Haus verlässt, taucht in der Zählliste nicht mehr auf.</li>
-<li><strong>Klare Bewertung.</strong> Ware, die nur noch mit Abschlag verkäuflich ist, darf in der Bilanz nicht mehr zum Einkaufspreis stehen (<a href="../glossar.html#niederstwertprinzip">Niederstwertprinzip</a>). Wer seine Ladenhüter vorher kennt, kann die <a href="../glossar.html#abwertung">Abwertung</a> in Ruhe mit dem Steuerberater besprechen.</li>
+<li><strong>Klare Bewertung.</strong> Ware, die voraussichtlich weniger einbringt, als sie gekostet hat, darf in der Bilanz nicht mehr zum Einkaufspreis stehen (<a href="../glossar.html#niederstwertprinzip">Niederstwertprinzip</a>). Wer seine Ladenhüter vorher kennt, kann die <a href="../glossar.html#abwertung">Abwertung</a> in Ruhe mit dem Steuerberater besprechen.</li>
 <li><strong>Geld und Platz fürs neue Jahr.</strong> Im Januar und Februar stehen bei vielen Fachhändlern Messen und <a href="../glossar.html#vororder">Vororder</a> an. Wer dann weiß, was noch vom letzten Mal liegt, bestellt weniger doppelt.</li>
 </ul>
 <h2>Schritt 1: Die Liste ziehen (erste Woche)</h2>
@@ -51,7 +51,7 @@ ARTICLES = [
  ('Ab wann gilt ein Artikel als Ladenhüter?', 'Im Handel hat sich die Grenze von 180 Tagen ohne Verkauf bewährt. Bei Ersatzteilen und sehr langsam drehendem Sortiment sind 365 Tage oft passender. Saisonware, neue Artikel und bewusst gehaltene Artikel nehmen Sie vorher heraus.'),
  ('Was mache ich mit Ladenhütern, die nach der Inventur noch da sind?', 'Bestellsperre setzen und in den ersten Wochen des neuen Jahres weiter abbauen, bevor Messe und Vororder anstehen. Jeder Monat, den die Ware länger liegt, kostet Lagerkosten, und ihr Restwert sinkt.'),
 ],
-'cta_h': 'Welche Artikel müssen vor der Inventur raus?', 'cta_p': 'Der Geld-im-Regal-Check (Excel, 49 €) gibt jedem Artikel einen Status – Ladenhüter, Überbestand, einschlafend, Fehlmengen-Risiko – und zeigt das freisetzbare Kapital in Euro.', 'cta_href': '../geld-im-regal-check.html', 'cta_btn': 'Geld-im-Regal-Check ansehen',
+'cta_h': 'Welche Artikel müssen vor der Inventur raus?', 'cta_p': 'Der Geld-im-Regal-Check (Excel, 49 € inkl. MwSt.) gibt jedem Artikel einen Status – Ladenhüter, Überbestand, einschlafend, Fehlmengen-Risiko – und zeigt das freisetzbare Kapital in Euro.', 'cta_href': '../geld-im-regal-check.html', 'cta_btn': 'Geld-im-Regal-Check ansehen',
 },
 {
 'slug': 'ladenhueter-abbauen',
@@ -159,7 +159,7 @@ ARTICLES = [
  ('Was ist ein einschlafender Artikel?', 'Ein Artikel, dessen Verkauf mehr als 40 Prozent unter dem Vorjahr liegt. Er hat oft noch eine normale Reichweite, wird aber zum Überbestand oder Ladenhüter, wenn weiter wie bisher bestellt wird.'),
  ('Wie berechne ich die Reichweite?', 'Bestand geteilt durch den Verkauf pro Tag. Den Verkauf pro Tag erhalten Sie, indem Sie den Jahresverkauf durch 365 teilen.'),
 ],
-'cta_h': 'Wo steckt bei Ihnen zu viel Ware?', 'cta_p': 'Der Geld-im-Regal-Check (Excel, 49 €) gibt jedem Artikel einen Status – Ladenhüter, Überbestand, einschlafend, Fehlmengen-Risiko – und zeigt das freisetzbare Kapital in Euro.', 'cta_href': '../geld-im-regal-check.html', 'cta_btn': 'Geld-im-Regal-Check ansehen',
+'cta_h': 'Wo steckt bei Ihnen zu viel Ware?', 'cta_p': 'Der Geld-im-Regal-Check (Excel, 49 € inkl. MwSt.) gibt jedem Artikel einen Status – Ladenhüter, Überbestand, einschlafend, Fehlmengen-Risiko – und zeigt das freisetzbare Kapital in Euro.', 'cta_href': '../geld-im-regal-check.html', 'cta_btn': 'Geld-im-Regal-Check ansehen',
 },
 {
 'slug': 'sicherheitsbestand-meldebestand-berechnen',
