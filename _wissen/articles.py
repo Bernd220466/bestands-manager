@@ -319,7 +319,7 @@ ARTICLES += [
  'about': ['Bestandsführung', 'Großhandel', 'Stammdaten', 'Inventur', 'Warenwirtschaftssystem'],
  'img': 'lagerleiter-im-aufgeraeumten-lager',
  'img_alt': 'Ein Lagerleiter geht durch ein aufgeräumtes Lager eines Sanitär-Großhandels',
- 'kurz': 'Bestandsführung heißt: Der Bestand im System stimmt mit dem Regal überein, und zwar nach Menge und Wert. Dazu gehören sechs Bausteine: saubere Stammdaten, jede Bewegung sofort gebucht, getrennte Bestandsarten (verfügbar, reserviert, gesperrt), eine nachvollziehbare Bewertung, regelmäßiges Zählen und ein paar Kennzahlen. Die teuersten Fehler sind unscheinbar: falsche Mengeneinheiten, nicht gebuchte Wareneingänge, fehlende Einkaufspreise und Umbuchungen, die als Verkauf zählen. Wer dem Systembestand nicht traut, bestellt „zur Sicherheit“ mehr. Das bindet schnell sechsstellige Beträge.',
+ 'kurz': 'Bestandsführung heißt: Der Bestand im System stimmt mit dem Regal überein, und zwar nach Menge und Wert. Dazu gehören sechs Bausteine: saubere Stammdaten, jede Bewegung sofort gebucht, getrennte Bestandsarten (verfügbar, reserviert, gesperrt), eine nachvollziehbare Bewertung, regelmäßiges Zählen und ein paar Kennzahlen. Die teuersten Fehler sind unscheinbar: falsche Mengeneinheiten, nicht gebuchte Wareneingänge, fehlende Einkaufspreise und Umbuchungen, die als Verkauf zählen. Wer dem Systembestand nicht traut, bestellt „zur Sicherheit“ mehr. Das kann schnell sechsstellige Beträge binden (Rechenbeispiel unten).',
  'kurz_list': 'Sechs Bausteine, die teuersten Fehler, ein Rechenbeispiel und sechs Schritte.',
  'faq': [('Was gehört zur Bestandsführung im Großhandel?',
           'Gepflegte Stammdaten, das sofortige Buchen aller Zu- und Abgänge, getrennte Bestandsarten (verfügbar, reserviert, gesperrt), eine nachvollziehbare Bewertung, regelmäßiges Zählen mit Abgleich und wenige Kennzahlen wie Bestandswert, Reichweite und Bestandsalter.'),
@@ -328,11 +328,11 @@ ARTICLES += [
          ('Woher kommen negative Bestände im Warenwirtschaftssystem?',
           'Meist wurde ein Wareneingang nicht oder zu spät gebucht, die Ware aber schon verkauft. Seltener sind es falsche Einheiten oder Buchungen auf den falschen Artikel. Negative Bestände nicht einfach auf null setzen, sondern die Ursache klären.'),
          ('Wie prüfe ich schnell, ob mein Bestand im System plausibel ist?',
-          'Rechnen Sie für alle Artikel Bestand mal Einkaufspreis und vergleichen Sie die Summe mit den Vorräten aus der Bilanz oder der letzten Inventur. Weicht sie um mehr als zehn Prozent ab, stimmt etwas Grundsätzliches nicht, meist Einheiten oder doppelte Zeilen.'),
+          'Rechnen Sie für alle Artikel Bestand mal Einkaufspreis und vergleichen Sie die Summe mit dem Inventurwert der letzten Inventur (in der Bilanz sind Abwertungen schon abgezogen). Weicht sie um mehr als zehn Prozent ab, ohne dass Abwertungen das erklären, stimmt etwas Grundsätzliches nicht, meist Einheiten oder doppelte Zeilen.'),
          ('Brauche ich für eine permanente Inventur eine besondere Bestandsführung?',
           'Ja. Vereinfacht gesagt müssen alle Zu- und Abgänge einzeln nach Tag, Art und Menge mit Belegen gebucht sein, jeder Artikel muss mindestens einmal im Geschäftsjahr gezählt und die Zählung protokolliert werden. Die Einzelheiten klären Sie mit Ihrer Steuerberatung.')],
  'cta_h': 'Wie sauber sind Ihre Bestandsdaten?',
- 'cta_p': 'Der Geld-im-Regal-Check prüft Ihren Export zuerst mit einer Ampel auf Summenzeilen, doppelte Nummern, fehlende Preise und negative Bestände. Danach zeigt er Ladenhüter, Überbestand und knappe Artikel. 49 €, mit Ihrem eigenen Export aus der Warenwirtschaft.',
+ 'cta_p': 'Der Geld-im-Regal-Check prüft Ihren Export zuerst mit einer Ampel auf Summenzeilen, doppelte Nummern, fehlende Preise und negative Bestände. Danach zeigt er Ladenhüter, Überbestand und knappe Artikel. 49 € inkl. MwSt., mit Ihrem eigenen Export aus der Warenwirtschaft.',
  'cta_href': '../geld-im-regal-check.html',
  'cta_btn': 'Zum Geld-im-Regal-Check',
  'body': '''<h2>Was Bestandsführung ist und was nicht</h2>
@@ -415,7 +415,7 @@ ARTICLES += [
 <p>Rund 161.000 Euro gebundenes Kapital und gut 32.000 Euro Kosten im Jahr, nur weil die Zahlen im System nicht verlässlich sind. Dieses Geld holen Sie nicht mit einer neuen Software zurück, sondern mit sauberer Bestandsführung. Wie sich der Kostensatz zusammensetzt, steht im Artikel <a href="lagerkosten-berechnen.html">Lagerhaltungskosten berechnen</a>.</p>
 
 <h2>Die schnelle Plausibilitätsprüfung</h2>
-<p>Bevor Sie irgendetwas auswerten oder entscheiden: Ziehen Sie eine Artikelliste mit Bestand und Einkaufspreis, rechnen Sie für jeden Artikel Bestand × Preis und addieren Sie alles. Liegt die Summe nahe an den <a href="../glossar.html#vorraete">Vorräten</a> aus Ihrer letzten Bilanz oder Inventur, passt die Liste. Weicht sie um mehr als zehn Prozent ab, stimmt etwas Grundsätzliches nicht. Fast immer sind es Einheiten, doppelte Zeilen oder eine <a href="../glossar.html#summenzeile">Summenzeile</a> am Ende der Liste, die mitgezählt wurde.</p>
+<p>Bevor Sie irgendetwas auswerten oder entscheiden: Ziehen Sie eine Artikelliste mit Bestand und Einkaufspreis, rechnen Sie für jeden Artikel Bestand × Preis und addieren Sie alles. Liegt die Summe nahe am Inventurwert Ihrer letzten Inventur, passt die Liste. Wenn Sie nur die Bilanz zur Hand haben: Dort sind Abwertungen auf Altware schon abgezogen, und der Bestand war am Stichtag ein anderer als heute. Rechnen Sie also mit etwas Abstand zu den <a href="../glossar.html#vorraete">Vorräten</a>. Weicht die Summe um mehr als zehn Prozent ab, ohne dass größere Abwertungen oder ein deutlich anderer Bestand das erklären, stimmt etwas Grundsätzliches nicht. Fast immer sind es Einheiten, doppelte Zeilen oder eine <a href="../glossar.html#summenzeile">Summenzeile</a> am Ende der Liste, die mitgezählt wurde.</p>
 
 <h2>Wo Perfektion sich nicht lohnt</h2>
 <p>Saubere Bestandsführung heißt nicht, jede Schraube einzeln zu verfolgen. Seien Sie ehrlich mit dem Aufwand:</p>
@@ -440,7 +440,7 @@ ARTICLES += [
 <h2>So gehen Sie vor: sechs Schritte</h2>
 <ol>
 <li><strong>Export ziehen.</strong> Eine Zeile pro Artikel mit Nummer, Bezeichnung, Bestand, Einkaufspreis, Verkauf der letzten 12 Monate und Datum des letzten Verkaufs. Stichtag notieren.</li>
-<li><strong>Plausibilität prüfen.</strong> Summe Bestand × Preis gegen die Vorräte aus der Bilanz. Bei mehr als zehn Prozent Abweichung erst die Ursache suchen.</li>
+<li><strong>Plausibilität prüfen.</strong> Summe Bestand × Preis gegen den Inventurwert der letzten Inventur. Bei mehr als zehn Prozent Abweichung, die Abwertungen nicht erklären, erst die Ursache suchen.</li>
 <li><strong>Fehlerliste abarbeiten.</strong> Artikel ohne Preis, mit negativem Bestand, mit doppelter Nummer und mit verdächtig hohem Bestandswert. Die 20 größten zuerst.</li>
 <li><strong>Buchungsregeln festlegen.</strong> Wareneingang am selben Tag, Umbuchungen getrennt vom Verkauf, Retouren erst nach Prüfung. Schriftlich, kurz, für alle im Lager und Innendienst.</li>
 <li><strong>Zählrhythmus einführen.</strong> A-Artikel und auffällige Artikel häufiger zählen, Differenzen klären und notieren, woher sie kamen.</li>
