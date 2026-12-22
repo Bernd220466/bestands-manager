@@ -308,4 +308,145 @@ ARTICLES += [
 ],
 'cta_h': 'Was kostet Ihr Lager im Jahr?', 'cta_p': 'Der kostenlose Lagerkosten-Rechner braucht vier Zahlen aus Ihrem Jahresabschluss und Ihren Lagerkostensatz. Ohne Anmeldung, Ihre Zahlen bleiben in Ihrem Browser.', 'cta_href': '../rechner.html', 'cta_btn': 'Zum Lagerkosten-Rechner',
 },
+{'slug': 'inventur-vorbereiten-bestandsabgleich',
+'title': 'Inventur vorbereiten: Bestand abgleichen und vor dem Stichtag aufräumen · Bestands-Manager.com',
+'h1': 'Inventur vorbereiten: So bringen Sie Buchbestand und Regal vor dem Stichtag zusammen',
+'desc': 'Inventur im Handel vorbereiten: Systembestand bereinigen, fremde Ware abgrenzen, Zähllisten und Stichtag planen, Inventurdifferenzen richtig klären. Mit Zeitplan, Rechenbeispiel und typischen Fehlern.',
+'date': '2026-12-22', 'date_de': '22. Dezember 2026',
+'about': ['Inventur', 'Inventurdifferenz', 'Bestandsabgleich', 'Stichtag'],
+'img': 'team-diskutiert-im-lager', 'img_alt': 'Ein Team bespricht sich im Lager an einem Tisch mit Laptop und Fittings',
+'kurz': 'Eine gute Inventur beginnt zwei bis drei Wochen vor dem Zählen. Zuerst bringen Sie den Systembestand in Ordnung: offene Wareneingänge, Retouren und Umbuchungen buchen, negative Bestände klären, Einheiten prüfen. Dann trennen Sie fremde Ware von eigener, ordnen das Lager in Zählbereiche und zählen ohne Sollmenge auf der Liste. Am Stichtag halten Sie die Warenbewegungen an oder schreiben sie lückenlos mit. Differenzen zählen Sie nach, bevor Sie buchen, und Sie schauen auf die Summe aller Abweichungen, nicht nur auf den Saldo.',
+'kurz_list': 'Systembestand bereinigen, fremde Ware abgrenzen, blind zählen, Differenzen nach Ursache klären.',
+'faq': [
+ ('Wie bereite ich eine Inventur im Handel vor?', 'In vier Schritten: Systembestand bereinigen (offene Buchungen, negative Bestände, Einheiten), fremde Ware abgrenzen (Kommissions- und Kundenware), das Lager in Zählbereiche ordnen und Zähllisten mit Lagerort und Mengeneinheit, aber ohne Sollmenge vorbereiten. Termin und Verfahren stimmen Sie vorher mit Ihrer Steuerberatung ab.'),
+ ('Muss die Inventur genau am 31. Dezember stattfinden?', 'Nein. Üblich ist eine zeitnahe Zählung, nach den Einkommensteuer-Richtlinien in der Regel innerhalb von zehn Tagen vor oder nach dem Bilanzstichtag, mit belegten Zu- und Abgängen bis zum Stichtag. Das Handelsrecht erlaubt unter Bedingungen auch eine Zählung bis drei Monate vorher oder zwei Monate nachher mit wertmäßiger Fortschreibung oder Rückrechnung. Welches Verfahren für Sie passt, klären Sie mit Ihrer Steuerberatung.'),
+ ('Was ist eine Inventurdifferenz?', 'Der Unterschied zwischen dem Bestand laut Warenwirtschaft (Buchbestand) und dem gezählten Bestand im Regal. Häufige Ursachen sind nicht gebuchte Wareneingänge oder Entnahmen, verwechselte Artikel, falsche Mengeneinheiten, Zählfehler und Schwund.'),
+ ('Gehört Kommissionsware in die Inventur?', 'Ware, die Ihnen nicht gehört, gehört nicht in Ihr Inventar: Konsignationsware des Lieferanten, Kundenware zur Reparatur und bereits berechnete Ware, die nur noch auf Abholung wartet, wenn das Eigentum schon übergegangen ist. Trennen Sie solche Ware vor der Zählung räumlich und kennzeichnen Sie sie.'),
+ ('Darf ich negative Bestände vor der Inventur einfach auf null setzen?', 'Nein. Ein negativer Bestand zeigt fast immer eine fehlende Buchung, meist einen nicht erfassten Wareneingang. Klären Sie die Ursache und buchen Sie den richtigen Vorgang nach. Sonst stimmen Bestand, Einkaufspreis und oft auch die Rechnungsprüfung nicht.'),
+],
+'cta_h': 'Nach der Inventur ist Ihr Bestand so sauber wie nie im Jahr',
+'cta_p': 'Nutzen Sie das: Ziehen Sie direkt danach den Export aus der Warenwirtschaft. Der Geld-im-Regal-Check zeigt Ihnen, wo Ladenhüter und Überbestand das meiste Geld binden, sortiert nach Euro.',
+'cta_href': '../geld-im-regal-check.html', 'cta_btn': 'Zum Geld-im-Regal-Check',
+'body': '''<h2>Warum die Vorbereitung wichtiger ist als die Zählung</h2>
+<p>Bei der <a href="../glossar.html#inventur">Inventur</a> vergleichen Sie zwei Zahlen: was die Warenwirtschaft sagt und was im Regal liegt. Jede Abweichung ist eine <a href="../glossar.html#inventurdifferenz">Inventurdifferenz</a>, und jede will geklärt werden. Viele dieser Differenzen sind keine echten Verluste, sondern Buchungen, die einfach noch fehlen: der Wareneingang vom Freitag, die Retoure, die seit Wochen im Gang steht, die Umbuchung ins Außenlager.</p>
+<p>Wer diese Fälle vor dem Zählen erledigt, hat nach dem Zählen weniger zu suchen. Und er sieht die Differenzen, die wirklich etwas bedeuten. Die Faustregel: <strong>Jede Stunde, die Sie vorher in den Buchbestand stecken, sparen Sie nachher mehrfach beim Suchen.</strong></p>
+
+<h2>Der Zeitplan im Überblick</h2>
+<div class="tw"><table><tr><th>Wann</th><th>Was</th><th>Wer</th></tr>
+<tr><td>3 Wochen vorher</td><td>Termin, Verfahren und Zählbereiche festlegen, mit der Steuerberatung abstimmen. Verantwortliche Person für die Inventur benennen.</td><td>Geschäftsführung</td></tr>
+<tr><td>2 bis 3 Wochen vorher</td><td>Systembestand bereinigen: offene Buchungen, negative Bestände, Einheiten, Plausibilitätsprüfung</td><td>Einkauf, Lager, Buchhaltung</td></tr>
+<tr><td>1 Woche vorher</td><td>Fremde Ware trennen und kennzeichnen, Lager ordnen, beschädigte Ware gesondert lagern, Zähllisten drucken, Zählteams einteilen</td><td>Lagerleitung</td></tr>
+<tr><td>Vortag</td><td>Letzte Wareneingänge und Lieferungen buchen, letzte Lieferschein- und Wareneingangsnummer notieren</td><td>Lager, Versand</td></tr>
+<tr><td>Zähltag</td><td>Bereich für Bereich zählen, Listen abzeichnen, Warenbewegungen anhalten oder lückenlos mitschreiben</td><td>Zählteams</td></tr>
+<tr><td>1 bis 2 Tage danach</td><td>Große Differenzen nachzählen, Ursachen klären, erst dann die Korrekturen buchen</td><td>Lagerleitung, Buchhaltung</td></tr>
+</table></div>
+
+<h2>Schritt 1: Den Systembestand bereinigen</h2>
+<p>Das ist der wichtigste Schritt und der, der am häufigsten fehlt. Ziel: Der <a href="../glossar.html#stichtag">Stichtag</a> soll im System so wenig offene Enden haben wie möglich.</p>
+<ul>
+<li><strong>Offene Wareneingänge buchen.</strong> Ware, die im Lager liegt, aber im System noch fehlt. Typisch: Lieferung angenommen, Wareneingang noch nicht erfasst, weil die Rechnung fehlt.</li>
+<li><strong>Retouren abschließen.</strong> Rücksendungen an Lieferanten, die schon gepackt sind, aber noch im Bestand stehen. Entweder vor dem Stichtag raus und buchen, oder bewusst im Bestand lassen und mitzählen. Mehr dazu im Glossar: <a href="../glossar.html#lieferantenretoure">Lieferantenretoure</a>.</li>
+<li><strong>Umbuchungen und Entnahmen nachholen.</strong> Ware, die ins Außenlager, in den Werkstattwagen oder in den eigenen Verbrauch gegangen ist.</li>
+<li><strong>Negative Bestände klären.</strong> „Minus 6 Stück“ gibt es im Regal nicht. Fast immer fehlt ein Wareneingang. Nicht auf null setzen, sondern den fehlenden Vorgang suchen und nachbuchen.</li>
+<li><strong>Mengeneinheiten prüfen.</strong> Wird ein Artikel in Stück geführt, aber im Beutel zu 10 eingekauft und gelagert? Dann zählt jemand am Regal Beutel und schreibt sie als Stück auf. Halten Sie auf der Zählliste fest, in welcher <a href="../glossar.html#mengeneinheit">Mengeneinheit</a> gezählt wird.</li>
+<li><strong>Stammdaten aufräumen.</strong> Doppelte Artikel, Artikel ohne Lagerplatz, Artikel mit Einkaufspreis 0. Wer jetzt <a href="../glossar.html#stammdaten">Stammdaten</a> pflegt, bekommt eine saubere Inventurliste.</li>
+</ul>
+<p>Danach machen Sie die <a href="../glossar.html#plausibilitaetspruefung">Plausibilitätsprüfung</a>: Bestand × Einkaufspreis für alle Artikel addieren und mit den <a href="../glossar.html#vorraete">Vorräten</a> aus der letzten Bilanz vergleichen. Eine Abweichung um mehr als zehn Prozent ist ein Warnsignal. Dann stecken meist falsche Einheiten, doppelte Zeilen oder <a href="../glossar.html#summenzeile">Summenzeilen</a> im Export. Ein Teil der Abweichung ist normal, weil die Bilanz Abwertungen enthält und der Bestand sich im Jahr verändert. Aber die Größenordnung muss passen.</p>
+<p><strong>Beispiel:</strong> Der Export ergibt 1.362.000 €. In der letzten Bilanz standen 1.190.000 € Vorräte. Die Abweichung beträgt 172.000 €, das sind gut 14 Prozent. Hier lohnt sich die Suche vor der Inventur, nicht danach.</p>
+
+<h2>Schritt 2: Eigene und fremde Ware trennen</h2>
+<p>In die Inventur gehört nur Ware, die Ihnen gehört. Genau da passieren viele Fehler, weil im Lager auch Ware liegt, die anderen gehört, und eigene Ware woanders liegt.</p>
+<div class="tw"><table><tr><th>Fall</th><th>Gehört in Ihr Inventar?</th><th>Was tun</th></tr>
+<tr><td>Ware im <a href="../glossar.html#konsignationslager">Konsignationslager</a> des Lieferanten</td><td>Nein, bis Sie sie entnehmen</td><td>Räumlich trennen, als Fremdware kennzeichnen</td></tr>
+<tr><td>Kundenware zur Reparatur oder Prüfung</td><td>Nein</td><td>Trennen und kennzeichnen</td></tr>
+<tr><td>Berechnete Ware, die zur Abholung bereitsteht</td><td>Nein, wenn das Eigentum schon beim Kunden ist</td><td>Separat stellen, mit Rechnungsnummer</td></tr>
+<tr><td><a href="../glossar.html#reservierter-bestand">Reservierter Bestand</a> für offene Aufträge</td><td>Ja, er ist noch Ihrer</td><td>Mitzählen</td></tr>
+<tr><td><a href="../glossar.html#gesperrter-bestand">Gesperrter Bestand</a> (beschädigt, reklamiert)</td><td>Ja</td><td>Mitzählen, aber gesondert erfassen</td></tr>
+<tr><td>Eigene Ware im Außenlager, beim Dienstleister oder auf dem Fahrzeug</td><td>Ja</td><td>Zählen lassen oder Bestätigung einholen</td></tr>
+</table></div>
+<p>Reserviert heißt nicht verkauft. Solange die Ware nicht ausgeliefert oder übergeben ist, zählt sie zu Ihrem Bestand. Bei Ware, die zwischen Lieferant und Ihnen unterwegs ist, kommt es darauf an, wann das Eigentum übergeht. Das klären Sie im Zweifel mit Ihrer Steuerberatung.</p>
+
+<h2>Schritt 3: Lager ordnen und Zählbereiche festlegen</h2>
+<ul>
+<li>Jeder Lagerplatz gehört zu genau einem Zählbereich. Kein Regal darf zwischen zwei Teams liegen, sonst wird doppelt oder gar nicht gezählt.</li>
+<li>Gleiche Artikel an einem Platz zusammenführen, angebrochene Packungen zusammenlegen.</li>
+<li>Beschädigte, veraltete oder unverkäufliche Ware nicht weglassen, sondern gesondert erfassen. Sie gehört ins Inventar, aber mit einem Vermerk zum Zustand. Diese Liste brauchen Sie für die Bewertung (<a href="../glossar.html#niederstwertprinzip">Niederstwertprinzip</a>, <a href="../glossar.html#abwertung">Abwertung</a>).</li>
+<li>Kleinteile dürfen auch gewogen oder gemessen werden, etwa Schrauben mit einer Zählwaage oder Kabel nach Metern. Halten Sie fest, wie gezählt wurde.</li>
+</ul>
+
+<h2>Schritt 4: Zähllisten und Zählteams</h2>
+<p><strong>Zählen Sie blind.</strong> Auf der Zählliste stehen Lagerort, Artikelnummer, Bezeichnung und Mengeneinheit, aber nicht der Buchbestand. Wer die Sollmenge sieht, schreibt sie im Zweifel ab. Dann finden Sie keine Differenz, obwohl eine da ist.</p>
+<ul>
+<li>Teams aus zwei Personen: eine zählt, eine schreibt. Wenn möglich zählt jemand, der den Bereich nicht täglich betreut.</li>
+<li>Jede Liste mit Datum, Bereich und Namen abzeichnen. Leere Felder durchstreichen, damit nichts nachgetragen wird.</li>
+<li>Artikel, die im Regal liegen, aber nicht auf der Liste stehen, auf einem Zusatzblatt erfassen, nicht einfach dazuschreiben.</li>
+<li>Wer mit Scanner oder App zählt: gleiche Regeln. Lagerplatz zuerst, dann Artikel, dann Menge.</li>
+</ul>
+
+<h2>Der Stichtag: Was die Regeln sagen</h2>
+<p>Für bilanzierende Händler ist die Inventur Pflicht. Sie muss nicht genau am 31. Dezember stattfinden. Die wichtigsten Varianten, nur zur Orientierung:</p>
+<div class="tw"><table><tr><th>Verfahren</th><th>Wann gezählt wird</th><th>Was Sie zusätzlich brauchen</th></tr>
+<tr><td>Zeitnahe Stichtagsinventur</td><td>In der Regel bis zehn Tage vor oder nach dem Bilanzstichtag (Einkommensteuer-Richtlinien)</td><td>Belegte Zu- und Abgänge zwischen Zähltag und Stichtag</td></tr>
+<tr><td>Vor- oder nachverlegte Inventur</td><td>Bis drei Monate vor oder zwei Monate nach dem Stichtag (§ 241 Abs. 3 HGB)</td><td>Wertmäßige Fortschreibung oder Rückrechnung auf den Stichtag</td></tr>
+<tr><td><a href="../glossar.html#permanente-inventur-und-stichprobeninventur">Permanente Inventur</a></td><td>Verteilt über das Jahr (§ 241 Abs. 2 HGB)</td><td>Lückenlose Bestandsbuchführung, jeder Artikel wird im Jahr gezählt, Zählungen dokumentiert</td></tr>
+</table></div>
+<p>Für Ware mit viel unkontrollierbarem Schwund oder für besonders wertvolle Artikel sind die verlegte und die permanente Inventur nach den Richtlinien nicht zulässig. Dann wird zeitnah zum Stichtag gezählt. Wer seinen Gewinn per Einnahmen-Überschuss-Rechnung ermittelt, hat grundsätzlich keine Inventurpflicht.</p>
+<p>Egal welches Verfahren: Am Zähltag stehen die Warenbewegungen im gezählten Bereich still, oder jede Bewegung wird mit Beleg mitgeschrieben. Notieren Sie die letzte Lieferschein- und Wareneingangsnummer vor der Zählung. So ist später klar, was vor und was nach dem Zählen gebucht wurde.</p>
+<p>Dieser Abschnitt ersetzt keine Steuerberatung. Stimmen Sie Termin und Verfahren vorher mit Ihrer Steuerberatung ab.</p>
+
+<h2>Nach dem Zählen: Differenzen richtig klären</h2>
+<p>Buchen Sie nicht sofort. Zuerst zählen Sie große Differenzen nach, dann suchen Sie die Ursache, dann buchen Sie. Legen Sie vorher eine Schwelle fest, ab der nachgezählt wird. <strong>Beispiel für eine Schwelle:</strong> mehr als 100 € Wert oder mehr als 5 Prozent der Menge. Welche Grenze passt, hängt von Ihrem Sortiment ab.</p>
+<h3>Rechenbeispiel: Warum der Saldo täuscht</h3>
+<p>Ein Elektro- und Sanitärgroßhandel hat nach der Zählung unter anderem diese fünf Differenzen. Das Beispiel ist ausgedacht, die Rechnung stimmt.</p>
+<div class="tw"><table><tr><th>Artikel</th><th>Buch</th><th>Gezählt</th><th>Differenz</th><th>Preis</th><th>Wert</th></tr>
+<tr><td>Kabel 3×1,5 mm², Ring 100 m</td><td>64</td><td>52</td><td>−12</td><td>58 €</td><td>−696 €</td></tr>
+<tr><td>Kabel 3×2,5 mm², Ring 100 m</td><td>30</td><td>42</td><td>+12</td><td>89 €</td><td>+1.068 €</td></tr>
+<tr><td>Pressfitting 22 mm (Stück)</td><td>400</td><td>40</td><td>−360</td><td>3,10 €</td><td>−1.116 €</td></tr>
+<tr><td>Thermostatventil</td><td>−6</td><td>14</td><td>+20</td><td>17,50 €</td><td>+350 €</td></tr>
+<tr><td>Fehlerstromschutzschalter</td><td>25</td><td>21</td><td>−4</td><td>46 €</td><td>−184 €</td></tr>
+<tr><td colspan="5"><strong>Saldo</strong></td><td><strong>−578 €</strong></td></tr>
+<tr><td colspan="5"><strong>Summe aller Abweichungen ohne Vorzeichen</strong></td><td><strong>3.414 €</strong></td></tr>
+</table></div>
+<p>Der Saldo von −578 € sieht harmlos aus. Tatsächlich stecken in den fünf Zeilen 3.414 € Abweichung und vier verschiedene Ursachen:</p>
+<ul>
+<li><strong>Kabel:</strong> zwölf Ringe zu wenig beim einen, zwölf zu viel beim anderen. Das ist eine Verwechslung, meist beim Wareneingang oder beim Kommissionieren. Korrigieren und die Ursache abstellen, etwa durch klar getrennte Lagerplätze.</li>
+<li><strong>Pressfitting:</strong> gezählt wurden 40 Beutel zu je 10 Stück. Nach dem Nachzählen in Stück ist die Differenz null. Ein Einheitenfehler auf der Zählliste.</li>
+<li><strong>Thermostatventil:</strong> Der negative Buchbestand war schon vorher ein Hinweis. Ein Wareneingang über 20 Stück fehlt. Nachbuchen und prüfen, ob die Rechnung dazu gebucht wurde.</li>
+<li><strong>Fehlerstromschutzschalter:</strong> Hier fehlt Ware ohne Erklärung. Vier Stück, 184 €. Das ist die einzige Differenz, die nach Schwund oder ungebuchter Entnahme aussieht.</li>
+</ul>
+<p>Hätte man nur den Saldo gebucht, wären drei Buchungsfehler im System geblieben, und der nächste Bestellvorschlag hätte mit falschen Mengen gerechnet. Schauen Sie deshalb immer auf beide Zahlen: Saldo und Summe ohne Vorzeichen.</p>
+
+<h2>Die Inventur als Bestandsrunde nutzen</h2>
+<p>Einmal im Jahr hat jeder Artikel jemanden, der davorsteht. Nutzen Sie das. Lassen Sie die Zählteams eine Spalte „Zustand“ ausfüllen: verstaubt, Verpackung beschädigt, veraltet. Daraus wird nach der Inventur Ihre Liste für die <a href="../glossar.html#ladenhueter">Ladenhüter</a>, also Artikel ab 180 Tagen ohne Verkauf, bei langsam drehender Ware ab 365 Tagen. Entscheiden Sie über diese Ware mit dem heutigen Verwertungswert, nicht mit dem Einkaufspreis. Wie das geht, steht im Leitfaden <a href="ladenhueter-abbauen.html">Ladenhüter erkennen und abbauen</a>.</p>
+
+<h2>Wann sich der Aufwand nicht lohnt</h2>
+<ul>
+<li><strong>Kleinstdifferenzen bei C-Artikeln.</strong> Drei Unterlegscheiben zu wenig brauchen keine Ursachenforschung. Nachzählen und Ursachen suchen lohnt sich ab Ihrer Schwelle.</li>
+<li><strong>Stichprobeninventur im Alleingang.</strong> Sie spart viel Zählarbeit, braucht aber ein anerkanntes mathematisch-statistisches Verfahren und meist Software und Abstimmung mit Steuerberatung oder Wirtschaftsprüfung. Kein Projekt für die letzten Tage im Dezember.</li>
+<li><strong>Permanente Inventur ohne saubere Buchführung.</strong> Sie funktioniert nur, wenn jede Bewegung zeitnah gebucht wird. Wer noch viele offene Wareneingänge hat, sollte erst das in Ordnung bringen.</li>
+</ul>
+
+<h2>Sechs häufige Fehler</h2>
+<ol>
+<li><strong>Erst am Zähltag anfangen.</strong> Offene Buchungen tauchen dann als Differenzen auf und kosten Tage.</li>
+<li><strong>Sollmenge auf der Zählliste.</strong> Wer sie sieht, findet seltener eine Abweichung.</li>
+<li><strong>Fremdware mitzählen.</strong> Konsignations- oder Kundenware erhöht Ihren Bestandswert, obwohl sie Ihnen nicht gehört.</li>
+<li><strong>Beschädigte Ware weglassen.</strong> Sie gehört ins Inventar, mit Vermerk für die Bewertung.</li>
+<li><strong>Negative Bestände auf null setzen.</strong> Die fehlende Buchung bleibt verborgen, die Rechnungsprüfung stimmt nicht.</li>
+<li><strong>Nur den Saldo buchen.</strong> Plus und Minus heben sich auf, die Fehler bleiben im System.</li>
+</ol>
+
+<h2>So gehen Sie vor</h2>
+<ol>
+<li>Termin und Verfahren mit der Steuerberatung abstimmen, eine verantwortliche Person benennen.</li>
+<li>Liste ziehen: negative Bestände, Artikel mit Einkaufspreis 0, offene Wareneingänge und Retouren. Abarbeiten.</li>
+<li>Plausibilitätsprüfung: Summe Bestand × Einkaufspreis gegen die Vorräte der letzten Bilanz.</li>
+<li>Fremde Ware trennen, Lager ordnen, Zählbereiche festlegen.</li>
+<li>Zähllisten ohne Sollmenge drucken, Teams zu zweit einteilen, Nachzählschwelle festlegen.</li>
+<li>Am Zähltag Bewegungen anhalten oder mitschreiben, letzte Belegnummern notieren.</li>
+<li>Differenzen ab der Schwelle nachzählen, Ursachen klären, dann buchen. Saldo und Summe ohne Vorzeichen festhalten.</li>
+<li>Gleich danach den Export ziehen und Ladenhüter und Überbestand auswerten. Wie Sie Überbestand ohne Rabattschlacht abbauen, steht im Artikel <a href="ueberbestand-abbauen.html">Überbestand abbauen</a>.</li>
+</ol>
+<p>Wie Sie die Daten aus Ihrer Warenwirtschaft prüfen und was ein Bestand im Jahr kostet, erklärt das Praxisbuch <a href="../buch.html">„Geld im Regal“</a> Schritt für Schritt. Was der Bestand Sie im Jahr kostet, rechnen Sie auch im Artikel <a href="lagerkosten-berechnen.html">Lagerhaltungskosten berechnen</a> nach.</p>'''},
+
 ]
