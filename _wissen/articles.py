@@ -340,6 +340,7 @@ ARTICLES += [
 <tr><td>Zähltag</td><td>Bereich für Bereich zählen, Listen abzeichnen, Warenbewegungen anhalten oder lückenlos mitschreiben</td><td>Zählteams</td></tr>
 <tr><td>1 bis 2 Tage danach</td><td>Große Differenzen nachzählen, Ursachen klären, erst dann die Korrekturen buchen</td><td>Lagerleitung, Buchhaltung</td></tr>
 </table></div>
+<p><strong>Wenig Zeit bis zum Stichtag?</strong> Dann erledigen Sie zuerst zwei Dinge: negative Bestände klären und fremde Ware trennen. Ob eine nachverlegte Inventur für Sie in Frage kommt, klären Sie mit Ihrer Steuerberatung.</p>
 
 <h2>Schritt 1: Den Systembestand bereinigen</h2>
 <p>Das ist der wichtigste Schritt und der, der am häufigsten fehlt. Ziel: Der <a href="../glossar.html#stichtag">Stichtag</a> soll im System so wenig offene Enden haben wie möglich.</p>
@@ -351,8 +352,8 @@ ARTICLES += [
 <li><strong>Mengeneinheiten prüfen.</strong> Wird ein Artikel in Stück geführt, aber im Beutel zu 10 eingekauft und gelagert? Dann zählt jemand am Regal Beutel und schreibt sie als Stück auf. Halten Sie auf der Zählliste fest, in welcher <a href="../glossar.html#mengeneinheit">Mengeneinheit</a> gezählt wird.</li>
 <li><strong>Stammdaten aufräumen.</strong> Doppelte Artikel, Artikel ohne Lagerplatz, Artikel mit Einkaufspreis 0. Wer jetzt <a href="../glossar.html#stammdaten">Stammdaten</a> pflegt, bekommt eine saubere Inventurliste.</li>
 </ul>
-<p>Danach machen Sie die <a href="../glossar.html#plausibilitaetspruefung">Plausibilitätsprüfung</a>: Bestand × Einkaufspreis für alle Artikel addieren und mit den <a href="../glossar.html#vorraete">Vorräten</a> aus der letzten Bilanz vergleichen. Eine Abweichung um mehr als zehn Prozent ist ein Warnsignal. Dann stecken meist falsche Einheiten, doppelte Zeilen oder <a href="../glossar.html#summenzeile">Summenzeilen</a> im Export. Ein Teil der Abweichung ist normal, weil die Bilanz Abwertungen enthält und der Bestand sich im Jahr verändert. Aber die Größenordnung muss passen.</p>
-<p><strong>Beispiel:</strong> Der Export ergibt 1.362.000 €. In der letzten Bilanz standen 1.190.000 € Vorräte. Die Abweichung beträgt 172.000 €, das sind gut 14 Prozent. Hier lohnt sich die Suche vor der Inventur, nicht danach.</p>
+<p>Danach machen Sie die <a href="../glossar.html#plausibilitaetspruefung">Plausibilitätsprüfung</a>: Bestand × Einkaufspreis für alle Artikel addieren und mit dem Wert der letzten Inventur vergleichen. Eine Abweichung um mehr als zehn Prozent ist ein Warnsignal. Dann stecken meist falsche Einheiten, doppelte Zeilen oder <a href="../glossar.html#summenzeile">Summenzeilen</a> im Export. Vergleichen Sie am besten mit dem Inventurwert vor <a href="../glossar.html#abwertung">Abwertungen</a>. In der Bilanz sind Abwertungen auf Altware schon abgezogen; eine höhere Summe in Ihrer Liste ist dann normal. Auch der Bestand verändert sich im Jahr. Aber die Größenordnung muss passen.</p>
+<p><strong>Beispiel:</strong> Der Export ergibt 1.362.000 €. Bei der letzten Inventur lag der Wert vor Abwertungen bei 1.190.000 €, und der Bestand hat sich seitdem kaum verändert. Die Abweichung beträgt 172.000 €, gut 14 Prozent. Hier lohnt sich die Suche vor der Inventur, nicht danach.</p>
 
 <h2>Schritt 2: Eigene und fremde Ware trennen</h2>
 <p>In die Inventur gehört nur Ware, die Ihnen gehört. Genau da passieren viele Fehler, weil im Lager auch Ware liegt, die anderen gehört, und eigene Ware woanders liegt.</p>
@@ -384,7 +385,7 @@ ARTICLES += [
 </ul>
 
 <h2>Der Stichtag: Was die Regeln sagen</h2>
-<p>Für bilanzierende Händler ist die Inventur Pflicht. Sie muss nicht genau am 31. Dezember stattfinden. Die wichtigsten Varianten, nur zur Orientierung:</p>
+<p>Für bilanzierende Händler ist die Inventur Pflicht. Sie muss nicht genau am 31. Dezember stattfinden. Die Angaben gelten für Deutschland. In Österreich und der Schweiz gelten eigene Regeln; fragen Sie dort Ihre Steuerberatung. Die wichtigsten Varianten, nur zur Orientierung:</p>
 <div class="tw"><table><tr><th>Verfahren</th><th>Wann gezählt wird</th><th>Was Sie zusätzlich brauchen</th></tr>
 <tr><td>Zeitnahe Stichtagsinventur</td><td>In der Regel bis zehn Tage vor oder nach dem Bilanzstichtag (Einkommensteuer-Richtlinien)</td><td>Belegte Zu- und Abgänge zwischen Zähltag und Stichtag</td></tr>
 <tr><td>Vor- oder nachverlegte Inventur</td><td>Bis drei Monate vor oder zwei Monate nach dem Stichtag (§ 241 Abs. 3 HGB)</td><td>Wertmäßige Fortschreibung oder Rückrechnung auf den Stichtag</td></tr>
@@ -398,7 +399,7 @@ ARTICLES += [
 <p>Buchen Sie nicht sofort. Zuerst zählen Sie große Differenzen nach, dann suchen Sie die Ursache, dann buchen Sie. Legen Sie vorher eine Schwelle fest, ab der nachgezählt wird. <strong>Beispiel für eine Schwelle:</strong> mehr als 100 € Wert oder mehr als 5 Prozent der Menge. Welche Grenze passt, hängt von Ihrem Sortiment ab.</p>
 <h3>Rechenbeispiel: Warum der Saldo täuscht</h3>
 <p>Ein Elektro- und Sanitärgroßhandel hat nach der Zählung unter anderem diese fünf Differenzen. Das Beispiel ist ausgedacht, die Rechnung stimmt.</p>
-<div class="tw"><table><tr><th>Artikel</th><th>Buch</th><th>Gezählt</th><th>Differenz</th><th>Preis</th><th>Wert</th></tr>
+<div class="tw"><table><tr><th>Artikel</th><th>Buch</th><th>Gezählt</th><th>Differenz</th><th>EK netto</th><th>Wert</th></tr>
 <tr><td>Kabel 3×1,5 mm², Ring 100 m</td><td>64</td><td>52</td><td>−12</td><td>58 €</td><td>−696 €</td></tr>
 <tr><td>Kabel 3×2,5 mm², Ring 100 m</td><td>30</td><td>42</td><td>+12</td><td>89 €</td><td>+1.068 €</td></tr>
 <tr><td>Pressfitting 22 mm (Stück)</td><td>400</td><td>40</td><td>−360</td><td>3,10 €</td><td>−1.116 €</td></tr>
@@ -417,7 +418,7 @@ ARTICLES += [
 <p>Hätte man nur den Saldo gebucht, wären drei Buchungsfehler im System geblieben, und der nächste Bestellvorschlag hätte mit falschen Mengen gerechnet. Schauen Sie deshalb immer auf beide Zahlen: Saldo und Summe ohne Vorzeichen.</p>
 
 <h2>Die Inventur als Bestandsrunde nutzen</h2>
-<p>Einmal im Jahr hat jeder Artikel jemanden, der davorsteht. Nutzen Sie das. Lassen Sie die Zählteams eine Spalte „Zustand“ ausfüllen: verstaubt, Verpackung beschädigt, veraltet. Daraus wird nach der Inventur Ihre Liste für die <a href="../glossar.html#ladenhueter">Ladenhüter</a>, also Artikel ab 180 Tagen ohne Verkauf, bei langsam drehender Ware ab 365 Tagen. Entscheiden Sie über diese Ware mit dem heutigen Verwertungswert, nicht mit dem Einkaufspreis. Wie das geht, steht im Leitfaden <a href="ladenhueter-abbauen.html">Ladenhüter erkennen und abbauen</a>.</p>
+<p>Einmal im Jahr hat jeder Artikel jemanden, der davorsteht. Nutzen Sie das. Lassen Sie die Zählteams eine Spalte „Zustand“ ausfüllen: verstaubt, Verpackung beschädigt, veraltet. Daraus wird nach der Inventur Ihre Liste für die <a href="../glossar.html#ladenhueter">Ladenhüter</a>, also Artikel ab 180 Tagen ohne Verkauf, bei Saisonware und Ersatzteilen ab 365 Tagen. Entscheiden Sie über diese Ware mit dem heutigen Verwertungswert, nicht mit dem Einkaufspreis. Wie das geht, steht im Leitfaden <a href="ladenhueter-abbauen.html">Ladenhüter erkennen und abbauen</a>.</p>
 
 <h2>Wann sich der Aufwand nicht lohnt</h2>
 <ul>
@@ -440,7 +441,7 @@ ARTICLES += [
 <ol>
 <li>Termin und Verfahren mit der Steuerberatung abstimmen, eine verantwortliche Person benennen.</li>
 <li>Liste ziehen: negative Bestände, Artikel mit Einkaufspreis 0, offene Wareneingänge und Retouren. Abarbeiten.</li>
-<li>Plausibilitätsprüfung: Summe Bestand × Einkaufspreis gegen die Vorräte der letzten Bilanz.</li>
+<li>Plausibilitätsprüfung: Summe Bestand × Einkaufspreis gegen den Inventurwert der letzten Inventur (vor Abwertungen).</li>
 <li>Fremde Ware trennen, Lager ordnen, Zählbereiche festlegen.</li>
 <li>Zähllisten ohne Sollmenge drucken, Teams zu zweit einteilen, Nachzählschwelle festlegen.</li>
 <li>Am Zähltag Bewegungen anhalten oder mitschreiben, letzte Belegnummern notieren.</li>
