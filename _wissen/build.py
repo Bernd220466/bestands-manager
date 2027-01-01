@@ -59,7 +59,13 @@ def head(title, desc, url, img, img_alt, ld):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../styles.css?v=20261101">
 <style>{CSS}</style>
-{''.join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False, separators=(',', ':')) + '</script>' + chr(10) for x in ld)}</head>
+{''.join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False, separators=(',', ':')) + '</script>' + chr(10) for x in ld)}<!-- Privacy-friendly analytics by Plausible -->
+<script async src="https://plausible.io/js/pa-BlTD1vB9gPIGbGxfx2cd7.js"></script>
+<script>
+  window.plausible=window.plausible||function(){{(plausible.q=plausible.q||[]).push(arguments)}},plausible.init=plausible.init||function(i){{plausible.o=i||{{}}}};
+  plausible.init()
+</script>
+</head>
 <body>
 <header class="top"><div class="wrap subnav">{LOGO}<a class="back" href="index.html">Alle Artikel</a></div></header>
 '''

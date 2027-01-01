@@ -308,4 +308,121 @@ ARTICLES += [
 ],
 'cta_h': 'Was kostet Ihr Lager im Jahr?', 'cta_p': 'Der kostenlose Lagerkosten-Rechner braucht vier Zahlen aus Ihrem Jahresabschluss und Ihren Lagerkostensatz. Ohne Anmeldung, Ihre Zahlen bleiben in Ihrem Browser.', 'cta_href': '../rechner.html', 'cta_btn': 'Zum Lagerkosten-Rechner',
 },
+{'slug': 'lagerhaltungskostensatz-ermitteln',
+'title': 'Lagerhaltungskostensatz ermitteln: Ihren eigenen Wert in sieben Schritten · Bestands-Manager.com',
+'h1': 'Lagerhaltungskostensatz ermitteln: So finden Sie Ihren eigenen Wert',
+'desc': 'Woher die Zahlen für Ihren Lagerhaltungskostensatz kommen: durchschnittlicher Lagerwert, Zinssatz, Abwertungen, Inventurdifferenzen, Außenlager, Handling und Versicherung. Mit durchgerechnetem Beispiel und Plausibilitätscheck.',
+'date': '2026-12-29', 'date_de': '29. Dezember 2026',
+'about': ['Lagerhaltungskostensatz', 'Lagerhaltungskosten', 'Kalkulatorische Zinsen', 'Durchschnittlicher Lagerbestand'],
+'img': 'mitarbeiterinnen-am-laptop', 'img_alt': 'Zwei Kolleginnen freuen sich gemeinsam über eine Auswertung am Laptop',
+'kurz': 'Ihren Lagerhaltungskostensatz ermitteln Sie in einem Nachmittag mit Zahlen, die Sie schon haben: Lagerwert im Monatsdurchschnitt, Ihr tatsächlicher Kreditzins, die Abwertungen auf Vorräte der letzten drei Jahre, die Inventurdifferenzen, die mengenabhängigen Flächenkosten, die Stunden fürs Zählen und Umlagern und der Versicherungsanteil für die Ware. Summe geteilt durch den durchschnittlichen Lagerwert ergibt den Satz. Im Handel landen die meisten zwischen 15 und 25 Prozent. Wer keine Zeit hat, rechnet mit 20 Prozent.',
+'kurz_list': 'Sieben Schritte, woher jede Zahl kommt, Beispiel und Plausibilitätscheck.',
+'faq': [
+ ('Wie ermittle ich meinen Lagerhaltungskostensatz?', 'Sie zählen alle Kosten eines Jahres zusammen, die entstehen, weil Ware im Lager liegt: Zinsen auf das gebundene Geld, Veralterung und Abwertungen, Schwund, mengenabhängige Fläche, Handling für Zählen und Umlagern und die Versicherung der Ware. Diese Summe teilen Sie durch den durchschnittlichen Lagerwert. Das Ergebnis in Prozent ist Ihr Lagerhaltungskostensatz.'),
+ ('Welcher Zinssatz gehört in den Lagerhaltungskostensatz?', 'Der Zins, den Sie für das gebundene Geld tatsächlich zahlen oder an anderer Stelle verlieren. Wer seinen Kontokorrentkredit nutzt, nimmt dessen Zinssatz. Wer ohne Kredit arbeitet, nimmt einen kalkulatorischen Zins, den die Geschäftsführung festlegt. Der Guthabenzins auf dem Geschäftskonto ist fast immer zu niedrig angesetzt.'),
+ ('Gehört die Hallenmiete in die Lagerhaltungskosten?', 'Nur der Teil, der mit der Menge wächst: ein zusätzliches Außenlager, angemietete Stellplätze, zusätzliche Regale. Die Grundmiete der eigenen Halle fällt auch bei halb leerem Lager an und gehört nicht in den Satz.'),
+ ('Warum soll ich den Lagerwert im Monatsdurchschnitt nehmen?', 'Weil viele Händler den Bestand vor dem Inventurstichtag bewusst niedrig halten. Der Mittelwert aus zwei Inventurwerten liegt dann unter dem Bestand, der das Jahr über wirklich im Regal liegt, und der Satz wird zu hoch. Besser ist der Durchschnitt aus dem Anfangsbestand und den zwölf Monatsendbeständen.'),
+ ('Was mache ich, wenn mein Satz unter 15 oder über 25 Prozent liegt?', 'Prüfen Sie zuerst Ihre Zahlen. Unter 15 Prozent fehlen oft die Abwertungen oder es wurde ein zu niedriger Zins angesetzt. Über 25 Prozent steckt oft ein einmaliger Sondereffekt drin, etwa eine große Verschrottung, oder die Grundmiete wurde mitgerechnet. Hält der Wert der Prüfung stand, arbeiten Sie mit ihm.'),
+],
+'cta_h': 'Ihr Satz steht? Dann rechnen Sie damit.', 'cta_p': 'Tragen Sie Ihren Lagerhaltungskostensatz in den kostenlosen Lagerkosten-Rechner ein. Er zeigt, was Ihr Bestand pro Jahr kostet und wie viel Geld frei würde. Ohne Anmeldung, Ihre Zahlen bleiben in Ihrem Browser.', 'cta_href': '../rechner.html', 'cta_btn': 'Zum Lagerkosten-Rechner',
+'body': '''<h2>Warum der eigene Satz sich lohnt</h2>
+<p>Was zum <a href="../glossar.html#lagerhaltungskostensatz">Lagerhaltungskostensatz</a> gehört und warum 20 Prozent ein brauchbarer Faustwert sind, steht im Artikel <a href="lagerkosten-berechnen.html">Was kostet Lagerhaltung?</a>. Hier geht es um den nächsten Schritt: Wo finden Sie die Zahlen für <strong>Ihren</strong> Wert, und wie prüfen Sie, ob er stimmt?</p>
+<p>Der Faustwert reicht, um Ladenhüter zu erkennen. Für drei Entscheidungen lohnt sich der eigene Satz: wenn der Lieferant Ihnen einen Mengenrabatt anbietet, wenn Sie ausrechnen, was ein Außenlager wirklich kostet, und wenn Sie der Bank oder dem Gesellschafter zeigen wollen, was der Bestandsabbau bringt. Liegt Ihr Wert bei 17 statt 20 Prozent, verschiebt sich jede dieser Rechnungen spürbar.</p>
+<div class="formel">Lagerhaltungskostensatz = bestandsabhängige Kosten pro Jahr ÷ durchschnittlicher Lagerwert × 100</div>
+
+<h2>Woher jede Zahl kommt</h2>
+<div class="tw"><table><tr><th>Baustein</th><th>Woher die Zahl kommt</th><th>Wer sie hat</th></tr>
+<tr><td><strong>Durchschnittlicher Lagerwert</strong></td><td>Lagerwert zu Einstandspreisen am Monatsende aus der Warenwirtschaft, zwölf Monate plus Anfangsbestand</td><td>Warenwirtschaft, Controlling</td></tr>
+<tr><td><strong>Zinsen</strong></td><td>Zinssatz aus Ihrem Kreditvertrag, sonst ein festgelegter kalkulatorischer Zins</td><td>Buchhaltung, Bank</td></tr>
+<tr><td><strong>Veralterung</strong></td><td>Abwertungen auf Vorräte, Verschrottungen, Verkäufe unter Einstand, Durchschnitt aus drei Jahren</td><td>Steuerberatung, Jahresabschluss</td></tr>
+<tr><td><strong>Schwund und Bruch</strong></td><td>Ausgebuchte Inventurdifferenzen und Bruch, als Wert</td><td>Inventurprotokoll, Buchhaltung</td></tr>
+<tr><td><strong>Fläche, mengenabhängig</strong></td><td>Miete Außenlager, zusätzliche Stellplätze, Mehrverbrauch Energie</td><td>Buchhaltung, Mietverträge</td></tr>
+<tr><td><strong>Handling</strong></td><td>Stunden für Zählen, Umlagern, Suchen, mal Stundensatz</td><td>Lagerleitung</td></tr>
+<tr><td><strong>Versicherung</strong></td><td>Anteil der Inhaltsversicherung, der auf die Ware entfällt</td><td>Versicherungsschein</td></tr>
+</table></div>
+
+<h2>Die sieben Schritte</h2>
+<h3>1. Den durchschnittlichen Lagerwert bestimmen</h3>
+<p>Nehmen Sie den Lagerwert zu Einstandspreisen am Ende jedes Monats und den Wert vom Jahresanfang. Diese 13 Werte zählen Sie zusammen und teilen durch 13. Das ist Ihr <a href="../glossar.html#durchschnittlicher-lagerbestand">durchschnittlicher Lagerbestand</a> in Euro.</p>
+<p>Der einfachere Weg, Anfangs- und Endbestand aus der Inventur zu mitteln, hat einen Haken: Viele Händler fahren den Bestand vor dem <a href="../glossar.html#stichtag">Stichtag</a> bewusst herunter. Dann ist der Mittelwert zu niedrig, und Ihr Satz wird zu hoch. Hat Ihre Warenwirtschaft keine Monatswerte gespeichert, nehmen Sie ab jetzt jeden Monatsersten einen Export auf und rechnen vorerst mit den Inventurwerten.</p>
+<h3>2. Den richtigen Zinssatz wählen</h3>
+<p>Läuft Ihr <a href="../glossar.html#kontokorrentkredit">Kontokorrentkredit</a> im Jahresverlauf regelmäßig im Minus, nehmen Sie dessen Zinssatz aus dem Kreditvertrag. Das Geld im Regal ist genau das Geld, das Ihnen auf dem Konto fehlt.</p>
+<p>Arbeiten Sie ohne Kredit, legen Sie einen <a href="../glossar.html#kalkulatorische-zinsen">kalkulatorischen Zins</a> fest. Fragen Sie sich: Was würde das Geld bringen, wenn es nicht im Regal läge? Nicht den Guthabenzins auf dem Geschäftskonto nehmen. Der ist fast immer zu niedrig und lässt das Lager billiger aussehen, als es ist.</p>
+<p>Ein Sonderfall ist <a href="../glossar.html#skonto">Skonto</a>. Wer Rechnungen ohne Skonto zahlt, weil das Geld im Lager steckt, zahlt einen hohen Preis: 2 Prozent Skonto für 20 Tage früheres Zahlen entsprechen aufs Jahr gerechnet rund 36 Prozent. Kommt das bei Ihnen öfter vor, ist Ihr echter Zins höher als der Kreditzins.</p>
+<h3>3. Veralterung aus drei Jahren mitteln</h3>
+<p>Der zweitgrößte Block ist meist die <a href="../glossar.html#veralterung">Veralterung</a>. Fragen Sie Ihre Steuerberatung nach den <a href="../glossar.html#abwertung">Abwertungen</a> auf Vorräte im Jahresabschluss. Dazu kommen Verschrottungen und Verluste aus Verkäufen unter Einstandspreis, etwa an Restpostenaufkäufer.</p>
+<p>Nehmen Sie den Durchschnitt aus drei Jahren. Abwertungen kommen in Schüben: ein Jahr mit großer Aufräumaktion, zwei ruhige Jahre. Ein einzelnes Jahr verzerrt den Satz nach oben oder nach unten.</p>
+<h3>4. Schwund und Bruch aus der Inventur holen</h3>
+<p>Nehmen Sie den Wert der <a href="../glossar.html#inventurdifferenz">Inventurdifferenzen</a>, die am Ende tatsächlich als Verlust ausgebucht wurden, plus Bruch und beschädigte Ware aus dem Jahr. Vorsicht: Viele Differenzen sind Buchungsfehler, die sich im nächsten Jahr wieder ausgleichen. Nehmen Sie deshalb auch hier lieber einen Mehrjahreswert. Mehr zum Begriff im Glossar: <a href="../glossar.html#schwund">Schwund</a>.</p>
+<h3>5. Nur die Fläche zählen, die mit der Menge wächst</h3>
+<p>Hier passiert der häufigste Fehler. Die Miete oder Abschreibung Ihrer eigenen Halle gehört nicht hinein. Sie zahlen sie auch, wenn das Lager halb leer ist. In den Satz gehört nur, was wegfiele oder kleiner würde, wenn weniger Ware da wäre: das angemietete Außenlager, zusätzliche Stellplätze beim Logistiker, Regale, die Sie nur wegen der Menge gekauft haben.</p>
+<h3>6. Handling in Stunden schätzen</h3>
+<p>Zählen Sie nur die Arbeit, die wegen des Bestands anfällt: die Stunden für die <a href="../glossar.html#inventur">Inventur</a>, das Umlagern, wenn Plätze knapp werden, und das Suchen. Wareneingang und Versand gehören nicht dazu. Die fallen auch bei kleinem Lager an, weil sie mit dem Umsatz wachsen, nicht mit dem Bestand. Eine ehrliche Schätzung der Lagerleitung reicht völlig.</p>
+<h3>7. Versicherung anteilig ansetzen</h3>
+<p>Aus dem Versicherungsschein nehmen Sie den Teil der Prämie, der auf die Vorräte entfällt. Oft ist die Versicherungssumme für Waren getrennt ausgewiesen. Der Block ist klein, gehört aber dazu.</p>
+
+<h2>Durchgerechnetes Beispiel</h2>
+<p><strong>Beispiel</strong> (ausgedachte Zahlen, damit Sie die Rechnung nachvollziehen können): Ein Elektrogroßhändler hat im Monatsdurchschnitt 800.000 Euro Ware im Lager. Er nutzt seinen Kontokorrentkredit zu 8 Prozent. Die Abwertungen auf Vorräte lagen in den letzten drei Jahren bei 30.000, 42.000 und 36.000 Euro, im Schnitt also 36.000 Euro. Das Außenlager kostet 1.500 Euro im Monat. Für die Inventur fallen 120 Stunden an, für Umlagern und Suchen zwei Stunden pro Woche an 50 Wochen, gerechnet mit 40 Euro pro Stunde.</p>
+<div class="tw"><table><tr><th>Baustein bei 800.000 € Lagerwert</th><th>Rechnung</th><th>Euro pro Jahr</th><th>Anteil</th></tr>
+<tr><td>Zinsen</td><td>800.000 € × 8 %</td><td>64.000 €</td><td>8,00 %</td></tr>
+<tr><td>Veralterung</td><td>(30.000 + 42.000 + 36.000) ÷ 3</td><td>36.000 €</td><td>4,50 %</td></tr>
+<tr><td>Fläche, mengenabhängig</td><td>1.500 € × 12 Monate</td><td>18.000 €</td><td>2,25 %</td></tr>
+<tr><td>Schwund und Bruch</td><td>ausgebuchte Differenzen, Mehrjahresschnitt</td><td>9.600 €</td><td>1,20 %</td></tr>
+<tr><td>Handling</td><td>(120 h + 2 h × 50) × 40 €</td><td>8.800 €</td><td>1,10 %</td></tr>
+<tr><td>Versicherung</td><td>Anteil Ware an der Prämie</td><td>3.200 €</td><td>0,40 %</td></tr>
+<tr><td><strong>Summe</strong></td><td></td><td><strong>139.600 €</strong></td><td><strong>17,45 %</strong></td></tr>
+</table></div>
+<p>139.600 Euro geteilt durch 800.000 Euro ergeben 17,45 Prozent. Der Händler rechnet künftig mit rund 17,5 Prozent statt mit dem Faustwert von 20 Prozent. Jeder Euro Ware kostet ihn also gut 17 Cent im Jahr.</p>
+
+<h2>Welcher Teil sofort Geld spart</h2>
+<p>Der Satz ist eine Kalkulation. Nicht jeder Prozentpunkt kommt sofort zurück, wenn der Bestand sinkt. Teilen Sie Ihren Satz deshalb in drei Gruppen:</p>
+<div class="tw"><table><tr><th>Gruppe</th><th>Im Beispiel</th><th>Wann spürbar</th></tr>
+<tr><td>Zinsen</td><td>8,00 %</td><td>Sofort, mit jedem Euro, der zurück aufs Konto kommt</td></tr>
+<tr><td>Veralterung, Schwund, Versicherung</td><td>6,10 %</td><td>Im Lauf des Jahres, wenn weniger Ware liegt und keine neuen Ladenhüter nachkommen</td></tr>
+<tr><td>Fläche und Handling</td><td>3,35 %</td><td>Erst, wenn Sie das Außenlager kündigen oder den Platz anders nutzen</td></tr>
+</table></div>
+<p>Diese Aufteilung ist das, was Bank und Gesellschafter überzeugt. Sie verspricht nichts, was nicht kommt.</p>
+
+<h2>Plausibilitätscheck: Stimmt mein Wert?</h2>
+<ul>
+<li><strong>Unter 15 Prozent:</strong> Oft fehlen die Abwertungen, oder es wurde der Guthabenzins statt des Kreditzinses genommen. Prüfen Sie Schritt 2 und 3.</li>
+<li><strong>Über 25 Prozent:</strong> Oft steckt die Grundmiete der eigenen Halle drin, alle Lagerlöhne statt nur des bestandsabhängigen Anteils, oder ein einmaliges Jahr mit großer Verschrottung. Prüfen Sie Schritt 3, 5 und 6.</li>
+<li><strong>Zwischen 15 und 25 Prozent:</strong> Der übliche Bereich im Handel. Weiter oben liegen Sie mit teurem Kredit und Ware, die schnell veraltet, etwa Elektronik. Weiter unten mit wenig Kredit und Ware, die kaum altert, etwa Rohre und Schrauben.</li>
+</ul>
+
+<h2>Was Sie mit dem Satz anfangen</h2>
+<p><strong>Lagerkosten pro Artikel:</strong> Bestandswert × Satz. Liegt das über dem <a href="../glossar.html#rohertrag">Rohertrag</a>, den der Artikel im Jahr bringt, gehört er auf die Prüfliste. Bei Ladenhütern rechnen Sie dabei mit dem heutigen Verwertungswert der Ware, nicht mit dem Einkaufspreis. Wie das geht, steht im Leitfaden <a href="ladenhueter-abbauen.html">Ladenhüter erkennen und abbauen</a>.</p>
+<p><strong>Rabatt-Check:</strong> Ein <a href="../glossar.html#mengenrabatt">Mengenrabatt</a> lohnt sich nur, wenn die Menge in höchstens 2 × Rabatt ÷ Lagerhaltungskostensatz Jahren verkauft ist. Im Beispiel: 8 Prozent Rabatt bei 17,45 Prozent ergibt 2 × 8 ÷ 17,45 = 0,92 Jahre, also rund 11 Monate. Mit dem Faustwert von 20 Prozent wären es knapp 10 Monate.</p>
+<div class="formel">Rabatt lohnt sich, wenn die Menge in höchstens 2 × Rabatt ÷ Satz Jahren verkauft ist</div>
+<p><strong>Außenlager:</strong> Rechnen Sie aus, wie viel Bestand Sie abbauen müssten, um das Außenlager zu kündigen. Dann sparen Sie nicht nur die Zinsen, sondern auch die Miete.</p>
+
+<h2>Wann sich der Aufwand nicht lohnt</h2>
+<ul>
+<li>Sie wollen nur wissen, welche Artikel zu lange liegen. Dafür reichen 20 Prozent.</li>
+<li>Ihre Abwertungen oder Monatsbestände sind nicht greifbar. Dann rechnen Sie erst mit 20 Prozent und ermitteln den eigenen Satz, sobald die Zahlen da sind.</li>
+<li>Sie jagen Nachkommastellen. Ob 17,45 oder 17,5 Prozent, ändert keine Entscheidung. Runden Sie auf einen halben Prozentpunkt.</li>
+</ul>
+
+<h2>Fünf häufige Fehler</h2>
+<ol>
+<li><strong>Die Grundmiete einrechnen.</strong> Sie fällt auch bei leerem Regal an.</li>
+<li><strong>Alle Lagerlöhne einrechnen.</strong> Wareneingang und Versand hängen am Umsatz, nicht am Bestand.</li>
+<li><strong>Den Guthabenzins nehmen.</strong> Das macht das Lager künstlich billig.</li>
+<li><strong>Nur ein Jahr Abwertungen nehmen.</strong> Ein gutes oder ein schlechtes Jahr verzerrt den Satz.</li>
+<li><strong>Einmal rechnen und nie wieder.</strong> Zinsen und Sortiment ändern sich. Prüfen Sie den Satz einmal im Jahr, am besten zusammen mit dem Jahresabschluss.</li>
+</ol>
+
+<h2>So gehen Sie vor</h2>
+<ol>
+<li>Lagerwerte zu Einstandspreisen für die letzten zwölf Monatsenden und den Jahresanfang ziehen, Durchschnitt bilden.</li>
+<li>Bei der Buchhaltung den Kreditzins erfragen, bei der Steuerberatung die Abwertungen auf Vorräte der letzten drei Jahre.</li>
+<li>Inventurprotokolle nach ausgebuchten Differenzen durchsehen.</li>
+<li>Mietverträge und Versicherungsschein nach den mengenabhängigen Anteilen prüfen.</li>
+<li>Mit der Lagerleitung die Stunden für Zählen, Umlagern und Suchen schätzen.</li>
+<li>Alles in eine Tabelle wie oben eintragen, Summe durch den Durchschnittswert teilen.</li>
+<li>Plausibilität prüfen und den Wert auf einen halben Prozentpunkt runden.</li>
+</ol>
+<p>Kalkulatorische Kosten wie Zinsen auf eigenes Geld spielen nur in Ihrer internen Rechnung eine Rolle, nicht in der Steuererklärung. Wie Vorräte in der Bilanz bewertet und abgewertet werden, besprechen Sie mit Ihrer Steuerberatung (Stichwort <a href="../glossar.html#niederstwertprinzip">Niederstwertprinzip</a>).</p>
+<p>Wie der Lagerhaltungskostensatz mit Ladenhütern, Überbestand und Bestellmengen zusammenhängt, zeige ich Schritt für Schritt im Praxisbuch <a href="../buch.html">„Geld im Regal“</a>.</p>''',
+},
 ]
