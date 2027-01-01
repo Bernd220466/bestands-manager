@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Lagerumschlag berechnen und verbessern: Formel und Beispiel · Bestands-Manager.com</title>
+<title>Lagerumschlag berechnen: Formel, Beispiel, fünf Hebel</title>
 <meta name="description" content="Wie berechnet man den Lagerumschlag, was sagt die Lagerdauer, und wie steigern Händler die Umschlagshäufigkeit? Formel, Rechenbeispiel und fünf Hebel.">
 <link rel="canonical" href="https://bestands-manager.com/wissen/lagerumschlag-berechnen.html">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
 <meta name="theme-color" content="#0F1E38">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Lagerumschlag berechnen und verbessern: Formel und Beispiel · Bestands-Manager.com">
+<meta property="og:title" content="Lagerumschlag berechnen: Formel, Beispiel, fünf Hebel">
 <meta property="og:description" content="Wie berechnet man den Lagerumschlag, was sagt die Lagerdauer, und wie steigern Händler die Umschlagshäufigkeit? Formel, Rechenbeispiel und fünf Hebel.">
 <meta property="og:url" content="https://bestands-manager.com/wissen/lagerumschlag-berechnen.html">
 <meta property="og:locale" content="de_DE">
@@ -44,7 +44,12 @@
 .mehr{display:grid;gap:10px;margin-top:10px}.mehr a{display:block;border:1px solid var(--line);border-radius:8px;padding:12px 14px;text-decoration:none}
 .list{display:grid;gap:14px;margin-top:20px}.list a{display:block;border:1px solid var(--line);border-radius:10px;padding:16px 18px;text-decoration:none;color:inherit}
 .list a b{display:block;font-size:1.15rem;margin-bottom:4px;color:var(--navy,#0F1E38)}
-.list a span{color:var(--muted)}</style>
+.list a span{color:var(--muted)}
+.gp{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:10px;padding:22px 24px;margin-top:36px;display:grid;gap:18px}
+.gp h2{margin:4px 0 8px}.gp ul{margin:8px 0 0}
+.gp .gratis-form iframe{width:100%}
+.gp-hint{background:var(--surface);border:1px dashed var(--orange);border-radius:8px;padding:12px 16px;margin:24px 0}
+.gp-hint a{font-weight:700}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Lagerumschlag berechnen und verbessern","description":"Wie berechnet man den Lagerumschlag, was sagt die Lagerdauer, und wie steigern Händler die Umschlagshäufigkeit? Formel, Rechenbeispiel und fünf Hebel.","image":"https://bestands-manager.com/img/team-feiert-kennzahlen-1200-bestands-manager.com.webp","author":{"@type":"Person","@id":"https://bestands-manager.com/#bernd","name":"Bernd Schäfer","url":"https://bestands-manager.com/#ueber","jobTitle":"Berater für Bestandsoptimierung im Handel"},"publisher":{"@type":"Organization","@id":"https://bestands-manager.com/#firma","name":"Bestands-Manager.com","logo":{"@type":"ImageObject","url":"https://bestands-manager.com/img/icon-512.png"}},"datePublished":"2026-11-01","dateModified":"2026-11-01","inLanguage":"de","mainEntityOfPage":"https://bestands-manager.com/wissen/lagerumschlag-berechnen.html","about":["Lagerumschlag","Lagerdauer","Wareneinsatz"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie berechnet man den Lagerumschlag?","acceptedAnswer":{"@type":"Answer","text":"Wareneinsatz pro Jahr geteilt durch den durchschnittlichen Lagerbestand, beides zu Einkaufspreisen. Beispiel: 4,2 Mio. € ÷ 1,2 Mio. € = 3,5."}},{"@type":"Question","name":"Was ist die Lagerdauer?","acceptedAnswer":{"@type":"Answer","text":"Die durchschnittliche Zahl der Tage, die Ware im Lager liegt: 365 geteilt durch den Lagerumschlag. Bei einem Umschlag von 3,5 sind es rund 104 Tage."}},{"@type":"Question","name":"Was ist ein guter Lagerumschlag im Handel?","acceptedAnswer":{"@type":"Answer","text":"Das hängt stark vom Sortiment ab. Aussagekräftiger als Branchenwerte ist der Vergleich mit dem eigenen Vorjahr und zwischen den Warengruppen."}},{"@type":"Question","name":"Wie erhöhe ich den Lagerumschlag?","acceptedAnswer":{"@type":"Answer","text":"Vor allem durch den Abbau von Überbestand und Ladenhütern, kleinere Bestellmengen und das Gegenrechnen von Mengenrabatten, ohne die Lieferfähigkeit der A-Artikel zu gefährden."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://bestands-manager.com/"},{"@type":"ListItem","position":2,"name":"Wissen","item":"https://bestands-manager.com/wissen/"},{"@type":"ListItem","position":3,"name":"Lagerumschlag berechnen und verbessern","item":"https://bestands-manager.com/wissen/lagerumschlag-berechnen.html"}]}</script>
@@ -73,6 +78,7 @@
 <tr><td><strong>Lagerumschlag</strong></td><td><strong>4.200.000 ÷ 1.200.000 = 3,5</strong></td></tr>
 <tr><td>Lagerdauer</td><td>365 ÷ 3,5 = 104 Tage</td></tr></table></div>
 <p>Das Lager wird 3,5-mal im Jahr komplett verkauft und ersetzt. Ein Euro Ware liegt im Durchschnitt 104 Tage, bevor er wieder hereinkommt.</p>
+<p class="gp-hint"><b>Gratis:</b> Der Ladenhüter-Schnellcheck (Excel) zeigt in 15 Minuten, wie viel Geld in Ihren Ladenhütern steckt. <a href="#gratis">Zum Gratis-Paket</a></p>
 <h2>Den Durchschnittsbestand richtig ermitteln</h2>
 <p>Ein einzelner Stichtag täuscht, etwa direkt vor der Saison oder nach der Inventur. Besser:</p>
 <ul>
@@ -98,6 +104,17 @@
 <p>Achten Sie dabei auf die <strong>Lieferfähigkeit</strong>. Ein höherer Umschlag ist nur dann ein Erfolg, wenn die wichtigen A-Artikel weiter verfügbar sind.</p>
 <h2>Häufige Fragen</h2>
 <div class="faq"><details><summary>Wie berechnet man den Lagerumschlag?</summary><p>Wareneinsatz pro Jahr geteilt durch den durchschnittlichen Lagerbestand, beides zu Einkaufspreisen. Beispiel: 4,2 Mio. € ÷ 1,2 Mio. € = 3,5.</p></details><details><summary>Was ist die Lagerdauer?</summary><p>Die durchschnittliche Zahl der Tage, die Ware im Lager liegt: 365 geteilt durch den Lagerumschlag. Bei einem Umschlag von 3,5 sind es rund 104 Tage.</p></details><details><summary>Was ist ein guter Lagerumschlag im Handel?</summary><p>Das hängt stark vom Sortiment ab. Aussagekräftiger als Branchenwerte ist der Vergleich mit dem eigenen Vorjahr und zwischen den Warengruppen.</p></details><details><summary>Wie erhöhe ich den Lagerumschlag?</summary><p>Vor allem durch den Abbau von Überbestand und Ladenhütern, kleinere Bestellmengen und das Gegenrechnen von Mengenrabatten, ohne die Lieferfähigkeit der A-Artikel zu gefährden.</p></details></div>
+<section class="gp" id="gratis" aria-labelledby="gratis-h">
+<div class="gp-text"><p class="eyebrow">Gratis-Paket</p>
+<h2 id="gratis-h">Wie viel Geld liegt in Ihren Ladenhütern?</h2>
+<p>Der „Ladenhüter-Schnellcheck“ (Excel) zeigt in 15 Minuten, wie viel Kapital in Ware steckt, die sich seit Monaten nicht verkauft – und mit welchen 20 Artikeln Sie anfangen. Mit dem Export, den Ihre Warenwirtschaft schon liefert.</p>
+<ul><li>Kein Makro, keine Software, Ihre Daten bleiben bei Ihnen</li><li>Nur 6 Spalten nötig, inklusive letztes Verkaufsdatum</li><li>Dazu gratis: die Buchvorschau „Geld im Regal“ und die Leseprobe „KI im Einkauf und Lager“</li></ul></div>
+<div class="gratis-form">
+        <iframe width="100%" height="420" src="https://3ac432e4.sibforms.com/v2/serve/MUIFAJrBO3l5MxD3EsmCRwwyY-PMK9cLquuYPTAvnssEUvMoh36KMolV19YL14yEUV4Pa9Guj617FA2U2yUIb597xCFL5dSSp0l1Wh4xAUoXrg6bFVMNtiPauXa8fZT5AXXsozqrR3FnLl3Gkprf_ukLRqtqrTHJl1OIYcNZkttWVdsiaG0pB0vpQjv65y7cf7HYeFkvUCY1zNFXrQ==" frameborder="0" scrolling="auto" allowfullscreen title="Anmeldung Ladenhüter-Schnellcheck" loading="lazy" style="display:block;max-width:100%;border:0"></iframe>
+        <p class="small" style="color:var(--muted);margin-top:8px">Mit „Gratis anfordern“ erhalten Sie die Excel-Datei, die Buchvorschau und die KI-Leseprobe und gelegentlich Praxistipps zur Bestandsoptimierung per E-Mail. Sie bestätigen Ihre Anmeldung per Link (Double-Opt-in) und können sich jederzeit abmelden. Versand über Brevo, Details in der <a href="../datenschutz.html#newsletter">Datenschutzerklärung</a>. Vor dem Download bestätigen Sie die <a href="../nutzungsbedingungen.html">Nutzungsbedingungen</a>.</p>
+        <p class="small" style="color:var(--muted);margin-top:6px"><strong>Keine E-Mail erhalten?</strong> Bitte schauen Sie auch im Spam-Ordner nach.</p>
+      </div>
+</section>
 <div class="cta"><h2>Wie hoch ist Ihr Lagerumschlag?</h2><p>Der kostenlose Lagerkosten-Rechner zeigt Umschlag, Reichweite und Lagerkosten aus vier Zahlen Ihres Jahresabschlusses und Ihrem Lagerkostensatz. Ohne Anmeldung.</p><a class="btn btn-primary" href="../rechner.html">Zum Lagerkosten-Rechner</a></div>
 <h2>Weiterlesen</h2>
 <div class="mehr"><a href="ladenhueter-abbauen.html">Ladenhüter erkennen und abbauen</a><a href="ueberbestand-abbauen.html">Überbestand abbauen, ohne zu verramschen</a><a href="sicherheitsbestand-meldebestand-berechnen.html">Sicherheitsbestand und Meldebestand berechnen</a><a href="bestandsoptimierung-ohne-software.html">Bestände senken ohne neue Software: Wann Excel reicht und wann nicht</a><a href="lagerkosten-berechnen.html">Was kostet Lagerhaltung? Den Lagerhaltungskostensatz berechnen</a><a href="../glossar.html">Glossar: alle Fachbegriffe kurz erklärt</a></div>

@@ -2,9 +2,9 @@
 ARTICLES = [
 {
 'slug': 'ladenhueter-abbauen',
-'title': 'Ladenhüter erkennen und abbauen: Leitfaden für Händler · Bestands-Manager.com',
+'title': 'Ladenhüter erkennen und abbauen: Leitfaden für Händler',
 'h1': 'Ladenhüter erkennen und abbauen',
-'desc': 'Ab wann ist ein Artikel ein Ladenhüter, und was tun Sie damit? Leitfaden für Groß- und Einzelhändler mit Rechenbeispiel, sieben Wegen zum Abbau und Regeln, damit keine neuen entstehen.',
+'desc': 'Ab wann ist ein Artikel ein Ladenhüter, und was tun Sie damit? Leitfaden für Händler mit Rechenbeispiel, sieben Wegen zum Abbau und Regeln gegen neue.',
 'date': '2026-11-01', 'date_de': '1. November 2026',
 'about': ['Ladenhüter', 'Bestandsoptimierung', 'Kapitalbindung'],
 'img': 'team-raeumt-ladenhueter-aus', 'img_alt': 'Ein Team räumt alte Kartons auf einen Rollwagen – ein Regal wird frei',
@@ -60,9 +60,9 @@ ARTICLES = [
 },
 {
 'slug': 'ueberbestand-abbauen',
-'title': 'Überbestand abbauen ohne Rabattschlacht: Leitfaden für Händler · Bestands-Manager.com',
+'title': 'Überbestand abbauen ohne Rabattschlacht: Leitfaden',
 'h1': 'Überbestand abbauen, ohne zu verramschen',
-'desc': 'Wann ist Bestand zu viel, und wie bauen Sie Überbestand ab, ohne Preise zu senken? Mit Reichweiten-Regel, Rechenbeispiel und fünf Schritten für Groß- und Einzelhändler.',
+'desc': 'Wann ist Bestand zu viel, und wie bauen Sie Überbestand ab, ohne Preise zu senken? Reichweiten-Regel, Rechenbeispiel und fünf Schritte für Händler.',
 'date': '2026-11-01', 'date_de': '1. November 2026',
 'about': ['Überbestand', 'Reichweite', 'Bestandsoptimierung'],
 'img': 'lagerleiter-im-aufgeraeumten-lager', 'img_alt': 'Ein Lagerleiter geht zufrieden durch einen breiten, aufgeräumten Gang',
@@ -110,9 +110,9 @@ ARTICLES = [
 },
 {
 'slug': 'sicherheitsbestand-meldebestand-berechnen',
-'title': 'Sicherheitsbestand und Meldebestand berechnen: einfach erklärt für den Handel · Bestands-Manager.com',
+'title': 'Sicherheitsbestand und Meldebestand berechnen',
 'h1': 'Sicherheitsbestand und Meldebestand berechnen',
-'desc': 'So berechnen Händler Meldebestand und Sicherheitsbestand: einfache Formel, Rechenbeispiel, Faustregel nach ABC-Klasse und die statistische Formel für Fortgeschrittene.',
+'desc': 'So berechnen Händler Meldebestand und Sicherheitsbestand: einfache Formel, Rechenbeispiel, Faustregel nach ABC-Klasse und die statistische Formel.',
 'date': '2026-11-01', 'date_de': '1. November 2026',
 'about': ['Sicherheitsbestand', 'Meldebestand', 'Fehlmengen', 'Disposition'],
 'img': 'verkaeuferin-uebergibt-ware', 'img_alt': 'An der Theke übergibt eine Verkäuferin einem Handwerker lächelnd die Ware',
@@ -157,9 +157,9 @@ ARTICLES = [
 ARTICLES += [
 {
 'slug': 'bestandsoptimierung-ohne-software',
-'title': 'Bestände senken ohne neue Software: Wann Excel reicht · Bestands-Manager.com',
+'title': 'Bestände senken ohne neue Software: Wann Excel reicht',
 'h1': 'Bestände senken ohne neue Software: Wann Excel reicht und wann nicht',
-'desc': 'Brauchen Händler eine Software zur Bestandsoptimierung? Was Sie mit dem Export aus der Warenwirtschaft und Excel schaffen, woran Sie erkennen, dass sich Software lohnt, und was vor dem Kauf zu tun ist.',
+'desc': 'Brauchen Händler Software zur Bestandsoptimierung? Was Sie mit dem Export aus der Warenwirtschaft und Excel schaffen und wann sich Software lohnt.',
 'date': '2026-11-01', 'date_de': '1. November 2026',
 'about': ['Bestandsoptimierung', 'Warenwirtschaftssystem', 'Software'],
 'img': 'team-plant-am-whiteboard', 'img_alt': 'Ein Team plant begeistert mit Haftnotizen am Whiteboard',
@@ -213,7 +213,7 @@ ARTICLES += [
 },
 {
 'slug': 'lagerumschlag-berechnen',
-'title': 'Lagerumschlag berechnen und verbessern: Formel und Beispiel · Bestands-Manager.com',
+'title': 'Lagerumschlag berechnen: Formel, Beispiel, fünf Hebel',
 'h1': 'Lagerumschlag berechnen und verbessern',
 'desc': 'Wie berechnet man den Lagerumschlag, was sagt die Lagerdauer, und wie steigern Händler die Umschlagshäufigkeit? Formel, Rechenbeispiel und fünf Hebel.',
 'date': '2026-11-01', 'date_de': '1. November 2026',
@@ -264,9 +264,9 @@ ARTICLES += [
 },
 {
 'slug': 'lagerkosten-berechnen',
-'title': 'Was kostet Lagerhaltung? Lagerhaltungskostensatz berechnen · Bestands-Manager.com',
+'title': 'Was kostet Lagerhaltung? Kostensatz berechnen',
 'h1': 'Was kostet Lagerhaltung? Den Lagerhaltungskostensatz berechnen',
-'desc': 'Lagerhaltungskosten im Handel: die sechs Kostenblöcke, typischer Lagerhaltungskostensatz von 15 bis 25 Prozent, Rechenbeispiel und warum manche Artikel jedes Jahr Geld verbrennen.',
+'desc': 'Lagerhaltungskosten im Handel: sechs Kostenblöcke, typischer Kostensatz von 15 bis 25 Prozent, Rechenbeispiel und warum manche Artikel Geld verbrennen.',
 'date': '2026-11-01', 'date_de': '1. November 2026',
 'about': ['Lagerhaltungskosten', 'Lagerhaltungskostensatz', 'Kapitalbindung'],
 'img': 'inhaberin-im-lager', 'img_alt': 'Eine Inhaberin steht lachend und selbstbewusst in ihrem hellen, aufgeräumten Lager',
